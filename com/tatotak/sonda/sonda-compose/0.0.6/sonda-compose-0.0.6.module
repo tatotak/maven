@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tatotak.sonda",
+    "module": "sonda-compose",
+    "version": "0.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.6"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-compose-0.0.6.aar",
+          "url": "sonda-compose-0.0.6.aar",
+          "size": 15960,
+          "sha512": "6d3ea6b275fb43f1e6c3ab1ae324f88c523cec19a05845faa45afc666e917ce0588e97ca5c57a51d97ae1f320178f29c91337203c56095a9aaf3555c6575913e",
+          "sha256": "ab43ff6979dbedb028fc9866b20b64d123a6886e49d3eab69a3f0e9d8aa32bb9",
+          "sha1": "cd7f1195b2f3a1f2adc4ab8de065064595f5c06e",
+          "md5": "0796172f49b70966c8fc0f60e9e1066b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.6"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-compose-0.0.6.aar",
+          "url": "sonda-compose-0.0.6.aar",
+          "size": 15960,
+          "sha512": "6d3ea6b275fb43f1e6c3ab1ae324f88c523cec19a05845faa45afc666e917ce0588e97ca5c57a51d97ae1f320178f29c91337203c56095a9aaf3555c6575913e",
+          "sha256": "ab43ff6979dbedb028fc9866b20b64d123a6886e49d3eab69a3f0e9d8aa32bb9",
+          "sha1": "cd7f1195b2f3a1f2adc4ab8de065064595f5c06e",
+          "md5": "0796172f49b70966c8fc0f60e9e1066b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sonda-compose-0.0.6-sources.jar",
+          "url": "sonda-compose-0.0.6-sources.jar",
+          "size": 2019,
+          "sha512": "07f20f3709c0f973aba3871bc39f9de08640fa203344d3e66562e7356c1ecc1d4851f2049adca81557f71b749b8f4a5226351674b7cc34fad43b673b49e4c75b",
+          "sha256": "376aaf0d0a4d263b1923098d65f0b964865172bb9c2090fb8449f738a775af02",
+          "sha1": "07809e62d777f759d9757c98b6676154e86ddc0f",
+          "md5": "6f7d1f30c4fe545688423608c18a1696"
+        }
+      ]
+    }
+  ]
+}
