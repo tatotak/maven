@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../span-compose/0.0.5/span-compose-0.0.5.module",
+    "group": "com.tatotak.span",
+    "module": "span-compose",
+    "version": "0.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-compose.aar",
+          "url": "span-compose-android-0.0.5.aar",
+          "size": 3910,
+          "sha512": "945b8e950c2125ba639cc2b75751428bf293b1d4e9d2a3417eff8d731f4d386512bb76c38a5edece3977d8466dfa37b406c4ccc00c867f044e1ccdf5e83076d8",
+          "sha256": "0175f3240c8435616a3c85541dec86a6f31b78773c7322c8ad4256e685999acc",
+          "sha1": "4e591566c79b300cca30a63b550424d4be689076",
+          "md5": "05a277440f5b87cb425c59b2c5b6b062"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.tatotak.span",
+          "module": "span-core",
+          "version": {
+            "requires": "0.0.5"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-text",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-compose.aar",
+          "url": "span-compose-android-0.0.5.aar",
+          "size": 3910,
+          "sha512": "945b8e950c2125ba639cc2b75751428bf293b1d4e9d2a3417eff8d731f4d386512bb76c38a5edece3977d8466dfa37b406c4ccc00c867f044e1ccdf5e83076d8",
+          "sha256": "0175f3240c8435616a3c85541dec86a6f31b78773c7322c8ad4256e685999acc",
+          "sha1": "4e591566c79b300cca30a63b550424d4be689076",
+          "md5": "05a277440f5b87cb425c59b2c5b6b062"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "span-compose-android-sources.jar",
+          "url": "span-compose-android-0.0.5-sources.jar",
+          "size": 1180,
+          "sha512": "e0aaddc20c1dd0e3b6ccd533b6fd273778426bee18a3b2b339ea407fd5d455857e62ca3831cf5b9bcefd35d604b866f5d32cc87f5f5ecf64b6cf06b7154b38ae",
+          "sha256": "23c86ee1f22820889b64e00c04fa65ac9922ff0e6f3620824dd2cf7da6034f84",
+          "sha1": "087eb49d01b64752dd6253540b59e187541fb00a",
+          "md5": "a6d3549bc472138df961b99ffbf089b1"
+        }
+      ]
+    }
+  ]
+}

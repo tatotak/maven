@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../span-core/0.0.5/span-core-0.0.5.module",
+    "group": "com.tatotak.span",
+    "module": "span-core",
+    "version": "0.0.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-core.aar",
+          "url": "span-core-android-0.0.5.aar",
+          "size": 2848,
+          "sha512": "659bd604b1c261d61e340320d2899793e3653557792c2e435ac8d566a3702063b71af1543818d2874719e0ce860a1c8e392645121fbf5ca8cfbb2f82aa8ef593",
+          "sha256": "458b19a6f34f645a77a8d85180f6e2b92920f114b647a7e41b934f39ac3ef8a6",
+          "sha1": "fb6ccfc37ef35ac02eddc2260cafef2b1fe6f7aa",
+          "md5": "4091be4ce61da7f9600e27fd7f55741d"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-text",
+          "version": {
+            "requires": "1.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-core.aar",
+          "url": "span-core-android-0.0.5.aar",
+          "size": 2848,
+          "sha512": "659bd604b1c261d61e340320d2899793e3653557792c2e435ac8d566a3702063b71af1543818d2874719e0ce860a1c8e392645121fbf5ca8cfbb2f82aa8ef593",
+          "sha256": "458b19a6f34f645a77a8d85180f6e2b92920f114b647a7e41b934f39ac3ef8a6",
+          "sha1": "fb6ccfc37ef35ac02eddc2260cafef2b1fe6f7aa",
+          "md5": "4091be4ce61da7f9600e27fd7f55741d"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "span-core-android-sources.jar",
+          "url": "span-core-android-0.0.5-sources.jar",
+          "size": 1228,
+          "sha512": "6980dda4b6f0762084439485086da09dbee809a3f088750b1cc58ae348a7e35c8d56b310334d338cc9714835620df03abc458a83f50b4d379a3500893727fdbd",
+          "sha256": "0f2689fc36690853b4e39b020f81204f1147fd15542b8b35ae0367bba6c82653",
+          "sha1": "8630bc99181dcc136be29ef6c72cc895e2928ff2",
+          "md5": "9f268329c9601d337879c775e1acc3c9"
+        }
+      ]
+    }
+  ]
+}
