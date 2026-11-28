@@ -1,0 +1,297 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tatotak.sonda",
+    "module": "sonda-compose",
+    "version": "0.0.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-saveable",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-compose-metadata.jar",
+          "url": "sonda-compose-0.0.7.jar",
+          "size": 2703,
+          "sha512": "6fe6a2d330495d70a9141b680374e2c41a989eaed44be4709aa66327323891d28db785596950feb4840ed1dba5b20b54b233def059f34abb5741ff5029ac676f",
+          "sha256": "8aed66e18c05d5e6ce8798189dc4a3925b1b895b8e2332498a44a01b3347f69c",
+          "sha1": "f3f49429e79f57da3a8301005bd796b6b7f9254c",
+          "md5": "bd9d3b13388a1305c3d466163eb0704d"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "sonda-compose-kotlin-sources.jar",
+          "url": "sonda-compose-0.0.7-sources.jar",
+          "size": 2257,
+          "sha512": "a6b390e04206065aed69629cb068938f0e98e44d15bb29a518fd17d65498967d5f42a6494ea6a181465601f5f15daa945121622949c2149900fa7b465af1d414",
+          "sha256": "3c8d0820214c519d022bd0d8cfc2e6ab5e47dbc23a0524b79f09b5bb22947cf8",
+          "sha1": "988a5a7fc4f0571db4d9d9c59d4e0b7739035715",
+          "md5": "89eb194ac3cd9d2b294012c2494147e3"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-android/0.0.7/sonda-compose-android-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-android",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-android/0.0.7/sonda-compose-android-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-android",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-android/0.0.7/sonda-compose-android-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-android",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-iosarm64/0.0.7/sonda-compose-iosarm64-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-iosarm64",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-iosarm64/0.0.7/sonda-compose-iosarm64-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-iosarm64",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-iosarm64/0.0.7/sonda-compose-iosarm64-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-iosarm64",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-iossimulatorarm64/0.0.7/sonda-compose-iossimulatorarm64-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-iossimulatorarm64",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-iossimulatorarm64/0.0.7/sonda-compose-iossimulatorarm64-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-iossimulatorarm64",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-iossimulatorarm64/0.0.7/sonda-compose-iossimulatorarm64-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-iossimulatorarm64",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-jvm/0.0.7/sonda-compose-jvm-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-jvm",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-jvm/0.0.7/sonda-compose-jvm-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-jvm",
+        "version": "0.0.7"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../sonda-compose-jvm/0.0.7/sonda-compose-jvm-0.0.7.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-compose-jvm",
+        "version": "0.0.7"
+      }
+    }
+  ]
+}

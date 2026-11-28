@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-compose/0.0.7/sonda-compose-0.0.7.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-compose",
+    "version": "0.0.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-compose-jvm.jar",
+          "url": "sonda-compose-jvm-0.0.7.jar",
+          "size": 16851,
+          "sha512": "7e99af30d4ad2e43ab5a9a95a75c50eda67872a974563b9ccae3e117edc11ff3b3467b806331883c07a0f5fe0ff49d04c39731aa1271b6ea5892df6038ceeabb",
+          "sha256": "9e9d2ca03c933c403b1ca34503cb982ef4f5875b855bb9db991d5473a405c6c8",
+          "sha1": "700e13d907ee6e8e36b493e1fef020569d23734e",
+          "md5": "a43a9bb6831ad3a3ef43b924969b0340"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime-saveable",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.10.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-compose-jvm.jar",
+          "url": "sonda-compose-jvm-0.0.7.jar",
+          "size": 16851,
+          "sha512": "7e99af30d4ad2e43ab5a9a95a75c50eda67872a974563b9ccae3e117edc11ff3b3467b806331883c07a0f5fe0ff49d04c39731aa1271b6ea5892df6038ceeabb",
+          "sha256": "9e9d2ca03c933c403b1ca34503cb982ef4f5875b855bb9db991d5473a405c6c8",
+          "sha1": "700e13d907ee6e8e36b493e1fef020569d23734e",
+          "md5": "a43a9bb6831ad3a3ef43b924969b0340"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "sonda-compose-jvm-sources.jar",
+          "url": "sonda-compose-jvm-0.0.7-sources.jar",
+          "size": 2257,
+          "sha512": "a6b390e04206065aed69629cb068938f0e98e44d15bb29a518fd17d65498967d5f42a6494ea6a181465601f5f15daa945121622949c2149900fa7b465af1d414",
+          "sha256": "3c8d0820214c519d022bd0d8cfc2e6ab5e47dbc23a0524b79f09b5bb22947cf8",
+          "sha1": "988a5a7fc4f0571db4d9d9c59d4e0b7739035715",
+          "md5": "89eb194ac3cd9d2b294012c2494147e3"
+        }
+      ]
+    }
+  ]
+}

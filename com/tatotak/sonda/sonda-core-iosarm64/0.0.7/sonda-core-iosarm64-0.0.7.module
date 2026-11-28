@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-core/0.0.7/sonda-core-0.0.7.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-core",
+    "version": "0.0.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-core-iosArm64Main.klib",
+          "url": "sonda-core-iosarm64-0.0.7.klib",
+          "size": 41664,
+          "sha512": "4a86b04037f7b36be18c7b86c0e50d2c279ac325735433b47280ad27f8b4941f711cbe62ff1d418c52bb984fc90b159be68a6056ba99b59ba837015685c23f90",
+          "sha256": "af14320d190de581b6eda2856a3621a270d9b3ed9f1da993b5ce3f2323f9a7f2",
+          "sha1": "760a63a0dfd8d948fcf163f448fe5dc8e102a5e2",
+          "md5": "9036c8f023e29d68e48042c12cdb69a9"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "sonda-core-iosarm64-sources.jar",
+          "url": "sonda-core-iosarm64-0.0.7-sources.jar",
+          "size": 11530,
+          "sha512": "1bd212dcf6654c8df5e0e40f01500ec73bb0b030956d9bd97f985de90460f50f3d222dcf0bd2af993c8f68c84f67b9709cbe44f8fd375a05721f5a70e979b1c4",
+          "sha256": "a549e2ebc6a1460168f90c000223f045bf899a799f8f69bd5b797a5062f7c769",
+          "sha1": "e6a34f8099272152f22d900938581d42004ee055",
+          "md5": "f2c9e06476e6f1f13a1124f34ff442c2"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-core-iosarm64-metadata.jar",
+          "url": "sonda-core-iosarm64-0.0.7-metadata.jar",
+          "size": 2306,
+          "sha512": "edde5c64d339d50a161c8fdcf1ffa2f27c119cfcb148e9f62b1000d36f4f5500ae567acd07d3fd903fb6886a45986d860b0e469e633f346409fdff5f88ec256d",
+          "sha256": "3eac74971e73d2af86e19959da3b23729f4bab955295d7827c47ced96a838fec",
+          "sha1": "c00fc5daa75eed560a807a58511455e7463eca2a",
+          "md5": "1988e99f487c646ff24fbcad60d97f5c"
+        }
+      ]
+    }
+  ]
+}
