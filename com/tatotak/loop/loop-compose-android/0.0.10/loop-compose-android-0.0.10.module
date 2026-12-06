@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-compose/0.0.10/loop-compose-0.0.10.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-compose",
+    "version": "0.0.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-compose.aar",
+          "url": "loop-compose-android-0.0.10.aar",
+          "size": 13726,
+          "sha512": "385c699e383cdfbe923e69f6c881714f389240d2daa7137db92e73f69b0ca6c0a84884c3e966cd78b854c94a6f81752ac61e170e934029156cd33dc2cd3acb51",
+          "sha256": "1dcd3100e4facb737afa1a075a58521e939fdb825bb62c6dc67d43ed302aa86f",
+          "sha1": "3019f51857ff0066a80904b47e873878118ea140",
+          "md5": "feea2086154480164bf6997540f61bb5"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-compose.aar",
+          "url": "loop-compose-android-0.0.10.aar",
+          "size": 13726,
+          "sha512": "385c699e383cdfbe923e69f6c881714f389240d2daa7137db92e73f69b0ca6c0a84884c3e966cd78b854c94a6f81752ac61e170e934029156cd33dc2cd3acb51",
+          "sha256": "1dcd3100e4facb737afa1a075a58521e939fdb825bb62c6dc67d43ed302aa86f",
+          "sha1": "3019f51857ff0066a80904b47e873878118ea140",
+          "md5": "feea2086154480164bf6997540f61bb5"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "loop-compose-android-sources.jar",
+          "url": "loop-compose-android-0.0.10-sources.jar",
+          "size": 2102,
+          "sha512": "9a1b052b0f0ceabafb2ba7f69e195402094e1ad540ee2800263c3080582ade2f412951454e6f195274b45ce68484e429708cfa6f112244f90a88674c61a996a9",
+          "sha256": "4964012cd437b8b3d913bf5566b661a621ac0c0c9c070f999bf498bcb98e2bba",
+          "sha1": "3b5b2d4d4d9a95447a140977ff118415d6edf632",
+          "md5": "7d673aadc23e668b57647908bcb2dbb5"
+        }
+      ]
+    }
+  ]
+}

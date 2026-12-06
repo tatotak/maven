@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-lifecycle/0.0.10/loop-lifecycle-0.0.10.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-lifecycle",
+    "version": "0.0.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-savedstate",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-lifecycle.aar",
+          "url": "loop-lifecycle-android-0.0.10.aar",
+          "size": 8835,
+          "sha512": "017ec0cf369a811e87b69e811feabd0a3d235b1a5d3f511d4db00beab464c56e3b0a7fd0f4fc8771ea05c68906c8200194da0bfc296081e71a09c90bb5d245ad",
+          "sha256": "d91a6ca16ee99c6697dc98a3199e2562887693a925ee43865917efba61528a83",
+          "sha1": "1532e7ec2588a464e4dfbd21b8719d29478715fb",
+          "md5": "2548b028f31de0fe6d477c5cd39491bb"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-savedstate",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-lifecycle.aar",
+          "url": "loop-lifecycle-android-0.0.10.aar",
+          "size": 8835,
+          "sha512": "017ec0cf369a811e87b69e811feabd0a3d235b1a5d3f511d4db00beab464c56e3b0a7fd0f4fc8771ea05c68906c8200194da0bfc296081e71a09c90bb5d245ad",
+          "sha256": "d91a6ca16ee99c6697dc98a3199e2562887693a925ee43865917efba61528a83",
+          "sha1": "1532e7ec2588a464e4dfbd21b8719d29478715fb",
+          "md5": "2548b028f31de0fe6d477c5cd39491bb"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "loop-lifecycle-android-sources.jar",
+          "url": "loop-lifecycle-android-0.0.10-sources.jar",
+          "size": 3066,
+          "sha512": "0cd5fb8286796335dadd9b1ee0eb3bfb69ae5211be6a95f7fabc7dc77f1c653c3bd333ba406f389dd4917d022ead30059c85784e6917f31ccae2062e85b7b517",
+          "sha256": "38a0e949edf291ca2c78b933320c9591b0c71a950605aa119d298ab233a92b3c",
+          "sha1": "de6dc15327580bc2112553b7dbdd6c9e21070f73",
+          "md5": "6355c0aca6e026c467d0062fef6a5367"
+        }
+      ]
+    }
+  ]
+}

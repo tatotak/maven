@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-test/0.0.10/loop-test-0.0.10.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-test",
+    "version": "0.0.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-test.aar",
+          "url": "loop-test-android-0.0.10.aar",
+          "size": 17842,
+          "sha512": "c0424bf9755896af136a875160af5e6931ae9ba6bd001c77dadb99ef0dffde6e3447ae337f651209fc6ffe8c8f6c628a8885db6a48261c054deef5a42cbe6266",
+          "sha256": "99c354620bb5a0ea4cd68739ba392b6807d3f55577ad68ced4f9023085ffdf2c",
+          "sha1": "c6198c1da1f7bb6b2050aa37dd4310bdc7991081",
+          "md5": "cc61074d0d3880a90d36dbd86411e759"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.33.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-test.aar",
+          "url": "loop-test-android-0.0.10.aar",
+          "size": 17842,
+          "sha512": "c0424bf9755896af136a875160af5e6931ae9ba6bd001c77dadb99ef0dffde6e3447ae337f651209fc6ffe8c8f6c628a8885db6a48261c054deef5a42cbe6266",
+          "sha256": "99c354620bb5a0ea4cd68739ba392b6807d3f55577ad68ced4f9023085ffdf2c",
+          "sha1": "c6198c1da1f7bb6b2050aa37dd4310bdc7991081",
+          "md5": "cc61074d0d3880a90d36dbd86411e759"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "loop-test-android-sources.jar",
+          "url": "loop-test-android-0.0.10-sources.jar",
+          "size": 4154,
+          "sha512": "75cdf963ed62e114873525bdc60f594370cc511a0dbafe113e935a1dd2f0b67e05c121e0c4f763c9555c2a441bebf23a83ddd7f89f8df6dc32934c7ad14c5add",
+          "sha256": "7c7627d3fdfcbc24d26f70b454b8503698552a7646f30f9d1afb654c5249de7b",
+          "sha1": "6ca1cdfe262a156c5ec473801d61b64e62b038d3",
+          "md5": "c3ef0391d720bf1d1e9787f90e30c3e7"
+        }
+      ]
+    }
+  ]
+}
