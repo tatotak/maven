@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-test/0.0.14/loop-test-0.0.14.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-test",
+    "version": "0.0.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.14"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-test-jvm.jar",
+          "url": "loop-test-jvm-0.0.14.jar",
+          "size": 17413,
+          "sha512": "faf64b43728d637a2df4c31979366c6701d9a17ab506a6ef333ab5605758b8e4a3ce0d767fb30cf6e092866eba8e44a476fe8193960f703e8ddc9e09c03e8160",
+          "sha256": "bc94775212a410962b184cace46dd5878f2b0820489095c45915dc0fcebdc2b2",
+          "sha1": "52238db7506815ae09067e824e1211c61f891859",
+          "md5": "479e5e05d7ed4ccc680c5decc80c02b4"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.14"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "atomicfu",
+          "version": {
+            "requires": "0.33.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-test-jvm.jar",
+          "url": "loop-test-jvm-0.0.14.jar",
+          "size": 17413,
+          "sha512": "faf64b43728d637a2df4c31979366c6701d9a17ab506a6ef333ab5605758b8e4a3ce0d767fb30cf6e092866eba8e44a476fe8193960f703e8ddc9e09c03e8160",
+          "sha256": "bc94775212a410962b184cace46dd5878f2b0820489095c45915dc0fcebdc2b2",
+          "sha1": "52238db7506815ae09067e824e1211c61f891859",
+          "md5": "479e5e05d7ed4ccc680c5decc80c02b4"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "loop-test-jvm-sources.jar",
+          "url": "loop-test-jvm-0.0.14-sources.jar",
+          "size": 4140,
+          "sha512": "61325afaba027bc223931d871b0b9b120ed18ebbd804e032d77ffe446e547ff2756bb68c48f7c3b72834fa3334ab485241f3f5eb997d69e2f24c7cecfdc338e7",
+          "sha256": "dd6688e0ae3eb859d556acba0954117dd9762cfc52822cf4f5f0ae8feac96780",
+          "sha1": "bf874e464786a8889ad7d20346e4a37564c6117f",
+          "md5": "507d5d3ea463d8fbd78533de5ab8b600"
+        }
+      ]
+    }
+  ]
+}

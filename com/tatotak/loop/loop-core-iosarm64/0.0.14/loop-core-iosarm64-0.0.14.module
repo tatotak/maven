@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-core/0.0.14/loop-core-0.0.14.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-core",
+    "version": "0.0.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-core-iosArm64Main.klib",
+          "url": "loop-core-iosarm64-0.0.14.klib",
+          "size": 71537,
+          "sha512": "d38fc74dd608427b31717d05f32180c5370c05ebed6e19573ed82a0810c71aff4183ea445b2eb310eb839b67ca8f07663a82fc7d8562d51eb35bb18c7ea6b37a",
+          "sha256": "d329fcf971f427946f125e8bca1c32cdd8032063c85768b244f525f34468052f",
+          "sha1": "9b52e7337d37e3a5a77f5734f728f62490435914",
+          "md5": "918834e1ceeda089e513c2f082f97f35"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "loop-core-iosarm64-sources.jar",
+          "url": "loop-core-iosarm64-0.0.14-sources.jar",
+          "size": 14292,
+          "sha512": "b3f10b0d202d94179ef74cc6b3cfd0d10bbf9bca118e70d57f8d1773f36d36ea7031ffb36a4ee4f42af98747e0ddf85ab7684d1de2147c7cf64de9e1fd419120",
+          "sha256": "c22c771e9a6c56015452c2fc41c543a073ccb7912546f99c26ec18289057bd9f",
+          "sha1": "12d18e087e8b39e349110e4c2c09e093dd576ffb",
+          "md5": "a7c3a3eaac9176cce0a630ccb2393511"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-core-iosarm64-metadata.jar",
+          "url": "loop-core-iosarm64-0.0.14-metadata.jar",
+          "size": 5229,
+          "sha512": "177d4654011d62ddb2e180e4b23ac4f1b6cc3e2541e2eb0551dbd2910a91e9750816cce2308765463786c3cb9a4d93cfcb376ffaf545143679c0c491669ce2f5",
+          "sha256": "7a958ca5656cf9ad7fb68f376211b6a5db6dd1e8b02e17bb14af218578f1ec78",
+          "sha1": "7eb3090650ef887e2e815a10809d14194c1ea15b",
+          "md5": "56aa895cc2242a715c21aef1b3fedacc"
+        }
+      ]
+    }
+  ]
+}
