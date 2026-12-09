@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-firebase-analytics/0.0.8/sonda-firebase-analytics-0.0.8.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-firebase-analytics",
+    "version": "0.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics.aar",
+          "url": "sonda-firebase-analytics-android-0.0.8.aar",
+          "size": 24316,
+          "sha512": "c5083049a261257c4217e32369a2d0f62fa845a01eec12d4cdd74f8ac23fd13eb18bdde7daab9baa5f65a5ae09e7f74797caa81b950751b0eb1d8b2dedac57d5",
+          "sha256": "d071657dbc0b27a41458d5cefa361fe496b385adf1137df7b06c4e00f9ab8c9c",
+          "sha1": "72dabff0aaf2bbd9159100715296921ab8966b99",
+          "md5": "cafc03bc871aabc24d95980803fedd77"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "35.1.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-analytics"
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics.aar",
+          "url": "sonda-firebase-analytics-android-0.0.8.aar",
+          "size": 24316,
+          "sha512": "c5083049a261257c4217e32369a2d0f62fa845a01eec12d4cdd74f8ac23fd13eb18bdde7daab9baa5f65a5ae09e7f74797caa81b950751b0eb1d8b2dedac57d5",
+          "sha256": "d071657dbc0b27a41458d5cefa361fe496b385adf1137df7b06c4e00f9ab8c9c",
+          "sha1": "72dabff0aaf2bbd9159100715296921ab8966b99",
+          "md5": "cafc03bc871aabc24d95980803fedd77"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-android-sources.jar",
+          "url": "sonda-firebase-analytics-android-0.0.8-sources.jar",
+          "size": 10083,
+          "sha512": "122d86ed079d4c8bba7e490ee1f3a6c7160300d9f729d15301f9a087a07662a8c7e1b51755d436ab08724b7650af255ed81cc72c160e92c2ed622e45a9653a03",
+          "sha256": "7ae5cc210c03173abc6e0f5765cd9d7c39dc230002272427d3deb498f4a237e2",
+          "sha1": "9f027d763cfe441c68a88697ca140446f8d5c11e",
+          "md5": "deb39a80cf9e424923b907bc2119315f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-firebase-analytics/0.0.8/sonda-firebase-analytics-0.0.8.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-firebase-analytics",
+    "version": "0.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-iosSimulatorArm64Main.klib",
+          "url": "sonda-firebase-analytics-iossimulatorarm64-0.0.8.klib",
+          "size": 24603,
+          "sha512": "28e6b48a97c034d0934304a3eddd4d99cec7e2560f3ad69c6f25989e4cc9ec0dad9959dcc371580085830bf2e0dd1299be4281d82accc572b527231585db4006",
+          "sha256": "717b07621ad3be61ee80db443bd9bd01d700e2a90cf97f3bfe9c993183e1982b",
+          "sha1": "d95d5c25bc037f10c87d5ce808c1bfa6fb994998",
+          "md5": "ce0e832aebcb75886cfbb6eda7f9ce18"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-iossimulatorarm64-sources.jar",
+          "url": "sonda-firebase-analytics-iossimulatorarm64-0.0.8-sources.jar",
+          "size": 7220,
+          "sha512": "069072a8a144f15928faa35c04063705a966d3eceecb8e82ca09f6349c39b5bf827b89e7273f42614fa21fda146d5bb15f336662422482669b64076de1376eba",
+          "sha256": "6075b2dfcbfb6f7587dcad5778b62059a5b95881e8280e54acc740e7bb0626c0",
+          "sha1": "0547670e07217730dcb37c9369ca92226f7d4525",
+          "md5": "44213f96c5ce155187225c8c0b6e69dd"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-iossimulatorarm64-metadata.jar",
+          "url": "sonda-firebase-analytics-iossimulatorarm64-0.0.8-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

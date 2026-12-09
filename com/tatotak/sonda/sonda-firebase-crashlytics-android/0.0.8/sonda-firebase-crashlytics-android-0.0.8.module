@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-firebase-crashlytics/0.0.8/sonda-firebase-crashlytics-0.0.8.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-firebase-crashlytics",
+    "version": "0.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-crashlytics.aar",
+          "url": "sonda-firebase-crashlytics-android-0.0.8.aar",
+          "size": 2144,
+          "sha512": "d2af88952567b1128975dc8d71c5884b867c91a81e47d608811e420c19c3d7d322869fc4a2fb0b6f58be87d140d6a8dcf4c41fcb9a31fb84199ebad53709785e",
+          "sha256": "7424799c9668d4c6757caf46bb27b137d8e670885d81499315fbd3965a0ad9ae",
+          "sha1": "8c2f7e36f60738cc53a4e5c8db037648c72f5f8b",
+          "md5": "91eadca39f6b209258a4ff7ea5e1b399"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "35.1.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-crashlytics"
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-crashlytics.aar",
+          "url": "sonda-firebase-crashlytics-android-0.0.8.aar",
+          "size": 2144,
+          "sha512": "d2af88952567b1128975dc8d71c5884b867c91a81e47d608811e420c19c3d7d322869fc4a2fb0b6f58be87d140d6a8dcf4c41fcb9a31fb84199ebad53709785e",
+          "sha256": "7424799c9668d4c6757caf46bb27b137d8e670885d81499315fbd3965a0ad9ae",
+          "sha1": "8c2f7e36f60738cc53a4e5c8db037648c72f5f8b",
+          "md5": "91eadca39f6b209258a4ff7ea5e1b399"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "sonda-firebase-crashlytics-android-sources.jar",
+          "url": "sonda-firebase-crashlytics-android-0.0.8-sources.jar",
+          "size": 1713,
+          "sha512": "225e4e321fe6669d8a2788fc5d47b1e845330a5f7b83ad4fbc6072e8537137ab1cc542b6ca58493032e53789460bb5868ae5f90d7aca2ba1ff0616afe3a2a04c",
+          "sha256": "6260d34c84d48fa9095646c8f111a9e5434055f6dadf579cef35dbe6cc6d196a",
+          "sha1": "e8e0dba80423a4c7c5de7e610537df0f392f64d7",
+          "md5": "bfe5e49bd3ec616bb3c4d8afb3bb76c8"
+        }
+      ]
+    }
+  ]
+}
