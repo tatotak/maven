@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-core/0.0.15/loop-core-0.0.15.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-core",
+    "version": "0.0.15",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-core.aar",
+          "url": "loop-core-android-0.0.15.aar",
+          "size": 83895,
+          "sha512": "baa5f2f4aabc0d381fe71f411db114b501d17f43502456a83765a77b08ca81d0cad9704d0e56aba29cad0504a55dbde22321e4fef7854add7c489b7e6698d54b",
+          "sha256": "4896400038d130971e177cf86f33040ad1cbe8df76cef7948aab137d838b586f",
+          "sha1": "7cf1fc09fff0f0bb0c22e4b5b1e9c53e4077262b",
+          "md5": "f315d45bae4ca4b0347ed18ce927669d"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-core.aar",
+          "url": "loop-core-android-0.0.15.aar",
+          "size": 83895,
+          "sha512": "baa5f2f4aabc0d381fe71f411db114b501d17f43502456a83765a77b08ca81d0cad9704d0e56aba29cad0504a55dbde22321e4fef7854add7c489b7e6698d54b",
+          "sha256": "4896400038d130971e177cf86f33040ad1cbe8df76cef7948aab137d838b586f",
+          "sha1": "7cf1fc09fff0f0bb0c22e4b5b1e9c53e4077262b",
+          "md5": "f315d45bae4ca4b0347ed18ce927669d"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "loop-core-android-sources.jar",
+          "url": "loop-core-android-0.0.15-sources.jar",
+          "size": 11245,
+          "sha512": "5a8f13b09fade2bc797a77ff3f90136fc84fa06c48f0f06ff4d2a626ade9e0a175a0e43978c5e2f0799bb133d44d9c7b7ef7ec42f06495589098467a7f9ac355",
+          "sha256": "c8bba295afc95bd0fb7c1cd2b0f78da5b910d11fb72065001987d71cf53fd127",
+          "sha1": "680d9d5cb32995d67507baaddef2f40d6e55be2d",
+          "md5": "ae403c22a8c13d1d0e6e8e636e23827b"
+        }
+      ]
+    }
+  ]
+}
