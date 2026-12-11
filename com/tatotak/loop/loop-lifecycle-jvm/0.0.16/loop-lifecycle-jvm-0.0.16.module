@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-lifecycle/0.0.16/loop-lifecycle-0.0.16.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-lifecycle",
+    "version": "0.0.16",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-savedstate",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.16"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-lifecycle-jvm.jar",
+          "url": "loop-lifecycle-jvm-0.0.16.jar",
+          "size": 1950,
+          "sha512": "803b8560c4cd1a2c1162ea467a520021e33adfd4f8b1fe39725cc410899f1fef6c2eb6bdafffef2ea8570a452ac99bb51e58304becf1faf62fdb07f6874ed92a",
+          "sha256": "9a86bccaf745374dba8b458a1f4a69c743fea6f1a00f45dc6275977899a803cc",
+          "sha1": "90362454186ed763b59aa13a28b25b5206374c6b",
+          "md5": "1df09d6d83b43b029b266b3b5253d949"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-viewmodel-savedstate",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.16"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-lifecycle-jvm.jar",
+          "url": "loop-lifecycle-jvm-0.0.16.jar",
+          "size": 1950,
+          "sha512": "803b8560c4cd1a2c1162ea467a520021e33adfd4f8b1fe39725cc410899f1fef6c2eb6bdafffef2ea8570a452ac99bb51e58304becf1faf62fdb07f6874ed92a",
+          "sha256": "9a86bccaf745374dba8b458a1f4a69c743fea6f1a00f45dc6275977899a803cc",
+          "sha1": "90362454186ed763b59aa13a28b25b5206374c6b",
+          "md5": "1df09d6d83b43b029b266b3b5253d949"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "loop-lifecycle-jvm-sources.jar",
+          "url": "loop-lifecycle-jvm-0.0.16-sources.jar",
+          "size": 1255,
+          "sha512": "3997236e16645c9338341ff5a15395e944c52350023669fdfd2b2f065aa48999846a4641c2af9f28a3208def8d0260b6ad42b4f1c9c56bf2dc0358acb8ab2987",
+          "sha256": "545ebc3d271066551639f9cc3dee30cea8abb7ec39a85e347876e1d15df36561",
+          "sha1": "6b63cc47c4326a4cb09e30b58a8ee256731543f3",
+          "md5": "89b60f31a43d81bee3d64ec0127bbfab"
+        }
+      ]
+    }
+  ]
+}

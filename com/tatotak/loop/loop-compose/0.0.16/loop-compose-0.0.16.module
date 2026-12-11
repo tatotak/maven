@@ -1,0 +1,340 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tatotak.loop",
+    "module": "loop-compose",
+    "version": "0.0.16",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.16"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-compose-metadata.jar",
+          "url": "loop-compose-0.0.16.jar",
+          "size": 3150,
+          "sha512": "5fdad3a8d165f692c135a1450e5e4c77850e6909ab502c0229cfc946bf3460c1dab23bcbfebcafecfd90cd1a4c7002c95e328df7acd4a327b1b7f4fa2748d1a2",
+          "sha256": "a6ebe37dc8308a6de1b3485845b948164e01d9b239d205b146e243de6a93904e",
+          "sha1": "28946fdc1365f6248dd73e2599b10dcf7c37f0a0",
+          "md5": "3c91b21494f0b2c88c4c01940ffe450f"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "loop-compose-kotlin-sources.jar",
+          "url": "loop-compose-0.0.16-sources.jar",
+          "size": 2102,
+          "sha512": "9a1b052b0f0ceabafb2ba7f69e195402094e1ad540ee2800263c3080582ade2f412951454e6f195274b45ce68484e429708cfa6f112244f90a88674c61a996a9",
+          "sha256": "4964012cd437b8b3d913bf5566b661a621ac0c0c9c070f999bf498bcb98e2bba",
+          "sha1": "3b5b2d4d4d9a95447a140977ff118415d6edf632",
+          "md5": "7d673aadc23e668b57647908bcb2dbb5"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../loop-compose-android/0.0.16/loop-compose-android-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-android",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../loop-compose-android/0.0.16/loop-compose-android-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-android",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../loop-compose-android/0.0.16/loop-compose-android-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-android",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-iosarm64/0.0.16/loop-compose-iosarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-iosarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-iosarm64/0.0.16/loop-compose-iosarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-iosarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-iosarm64/0.0.16/loop-compose-iosarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-iosarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-iossimulatorarm64/0.0.16/loop-compose-iossimulatorarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-iossimulatorarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-iossimulatorarm64/0.0.16/loop-compose-iossimulatorarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-iossimulatorarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-iossimulatorarm64/0.0.16/loop-compose-iossimulatorarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-iossimulatorarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../loop-compose-jvm/0.0.16/loop-compose-jvm-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-jvm",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../loop-compose-jvm/0.0.16/loop-compose-jvm-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-jvm",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../loop-compose-jvm/0.0.16/loop-compose-jvm-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-jvm",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-macosarm64/0.0.16/loop-compose-macosarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-macosarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-macosarm64/0.0.16/loop-compose-macosarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-macosarm64",
+        "version": "0.0.16"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../loop-compose-macosarm64/0.0.16/loop-compose-macosarm64-0.0.16.module",
+        "group": "com.tatotak.loop",
+        "module": "loop-compose-macosarm64",
+        "version": "0.0.16"
+      }
+    }
+  ]
+}
