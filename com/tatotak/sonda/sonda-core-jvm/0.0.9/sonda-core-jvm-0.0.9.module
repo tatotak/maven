@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-core/0.0.9/sonda-core-0.0.9.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-core",
+    "version": "0.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-core-jvm.jar",
+          "url": "sonda-core-jvm-0.0.9.jar",
+          "size": 79942,
+          "sha512": "42b031c26f11b7086b24bd45bfd57eac1f180f499a86668cd564637dc500b214bb4069a1867a9eb8db30d0bbdb069aef5ab6d9fb7fe66b1746d4c6044e7b0d80",
+          "sha256": "9e3533cfd66b33d7f4c9b1d00b5cf5e4565e064559db7efba9f9ad860781477c",
+          "sha1": "b9a0b8951ac72ea69d01b99eed52a16d9234ef4b",
+          "md5": "d7b743d359fcf1d2168bd2d90f288916"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-core-jvm.jar",
+          "url": "sonda-core-jvm-0.0.9.jar",
+          "size": 79942,
+          "sha512": "42b031c26f11b7086b24bd45bfd57eac1f180f499a86668cd564637dc500b214bb4069a1867a9eb8db30d0bbdb069aef5ab6d9fb7fe66b1746d4c6044e7b0d80",
+          "sha256": "9e3533cfd66b33d7f4c9b1d00b5cf5e4565e064559db7efba9f9ad860781477c",
+          "sha1": "b9a0b8951ac72ea69d01b99eed52a16d9234ef4b",
+          "md5": "d7b743d359fcf1d2168bd2d90f288916"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "sonda-core-jvm-sources.jar",
+          "url": "sonda-core-jvm-0.0.9-sources.jar",
+          "size": 20257,
+          "sha512": "2ec9e20b62eca81767589b196dc93134548b5ea4b28eb7b6fd5bcf7cd6d887643b6de9ee3549039604e65e9479b155724184ccc979d8a27dc266be1131f1038f",
+          "sha256": "925f1e66020051b95170e78c7b8fde47bbd8534637804f354c36d73c5e16d56a",
+          "sha1": "0e4da579e41998bd003b837fa7159d5de0318e3a",
+          "md5": "bead21ce964e9975532ead232fc953f5"
+        }
+      ]
+    }
+  ]
+}

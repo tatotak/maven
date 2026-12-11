@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-firebase-performance/0.0.9/sonda-firebase-performance-0.0.9.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-firebase-performance",
+    "version": "0.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-perf",
+          "version": {
+            "requires": "23.0.1"
+          }
+        },
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-performance.aar",
+          "url": "sonda-firebase-performance-android-0.0.9.aar",
+          "size": 9452,
+          "sha512": "3f3bf6b02a77d96daf6e23d633f352366ddd2d91b9b588abc457b6bf90c8beb1db3759aac99e1b0e71cf3ee062fb972be7aa5ce86a90efaee675d4ce114a3cf2",
+          "sha256": "ef8d916cbd8af9528f6168fcff2f59d1f500c0a83cceb1122710fefe478fd25e",
+          "sha1": "b94a4d631c7e92a36c86e6d285f7c9a292663c9c",
+          "md5": "6d628557ad22310230115a44ecb0f6d7"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-perf",
+          "version": {
+            "requires": "23.0.1"
+          }
+        },
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-performance.aar",
+          "url": "sonda-firebase-performance-android-0.0.9.aar",
+          "size": 9452,
+          "sha512": "3f3bf6b02a77d96daf6e23d633f352366ddd2d91b9b588abc457b6bf90c8beb1db3759aac99e1b0e71cf3ee062fb972be7aa5ce86a90efaee675d4ce114a3cf2",
+          "sha256": "ef8d916cbd8af9528f6168fcff2f59d1f500c0a83cceb1122710fefe478fd25e",
+          "sha1": "b94a4d631c7e92a36c86e6d285f7c9a292663c9c",
+          "md5": "6d628557ad22310230115a44ecb0f6d7"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "sonda-firebase-performance-android-sources.jar",
+          "url": "sonda-firebase-performance-android-0.0.9-sources.jar",
+          "size": 3253,
+          "sha512": "f89b923f3310d4755a2955e02dd28c26a796a40a4f0ecac3fc92a11ba8f1c339540587a6af4e847dca413e1f592660ac27e274d82f5f6334fc9884df7899c966",
+          "sha256": "5d94b7d6d183c75deefad44e830c8dbe6570aa81f5e1d00ab9af994bbf7fdc79",
+          "sha1": "5a81d49717479b4ff3e98111ee38f5e119d37195",
+          "md5": "fffcee8d5c53801d9086939d3d572749"
+        }
+      ]
+    }
+  ]
+}

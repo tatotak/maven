@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-firebase-analytics/0.0.9/sonda-firebase-analytics-0.0.9.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-firebase-analytics",
+    "version": "0.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-jvm.jar",
+          "url": "sonda-firebase-analytics-jvm-0.0.9.jar",
+          "size": 22771,
+          "sha512": "88c0ebfc34c9bce1d95d01ae4add9ffa7083edf71ab5bdb898fb38ddcea53ad758ae639ab945da488df34ec7a45eed1630178502d3a2b337041a4752f162337a",
+          "sha256": "1cdbc4dc8b5ecfeb9f8b8fed72db53bc649d162b19ff4af0788194fcdfe708bc",
+          "sha1": "27cc6cd75199b92bb71f8dd487ebd4b5d3b35fe1",
+          "md5": "de738304e437613e8d70dd166c630264"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-jvm.jar",
+          "url": "sonda-firebase-analytics-jvm-0.0.9.jar",
+          "size": 22771,
+          "sha512": "88c0ebfc34c9bce1d95d01ae4add9ffa7083edf71ab5bdb898fb38ddcea53ad758ae639ab945da488df34ec7a45eed1630178502d3a2b337041a4752f162337a",
+          "sha256": "1cdbc4dc8b5ecfeb9f8b8fed72db53bc649d162b19ff4af0788194fcdfe708bc",
+          "sha1": "27cc6cd75199b92bb71f8dd487ebd4b5d3b35fe1",
+          "md5": "de738304e437613e8d70dd166c630264"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-jvm-sources.jar",
+          "url": "sonda-firebase-analytics-jvm-0.0.9-sources.jar",
+          "size": 8912,
+          "sha512": "b202690b873d8da0c07d70b07c712cec905ac7a2382c5db9b53eeb0bb2ebe703614bf8e1b39dfc1550954aa275e2b78d475eb4cecb136bc758068fad99453963",
+          "sha256": "3ed01ac3eaa89b42bd80c0de6163085ac85e420d55cd9d2f827a9e709b593c47",
+          "sha1": "9d7216d43ca07a9c44817d1316015957f124f928",
+          "md5": "3277d1d70df727e726bbc094c5649c79"
+        }
+      ]
+    }
+  ]
+}

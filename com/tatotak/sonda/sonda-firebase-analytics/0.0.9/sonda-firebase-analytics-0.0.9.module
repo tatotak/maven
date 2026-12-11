@@ -1,0 +1,276 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tatotak.sonda",
+    "module": "sonda-firebase-analytics",
+    "version": "0.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-metadata.jar",
+          "url": "sonda-firebase-analytics-0.0.9.jar",
+          "size": 6440,
+          "sha512": "af9cadbcb3ff190acb8809991827227f953648e66c41116b034035fadabaa3e40ce83c03167759a3d136de6c2eaa47e3dfcf09794f15d4bbe1267444875d7f04",
+          "sha256": "8a3964ec53d24d62c8754303cb8a1ccecf6af6eb310b0dd8b0647029d5f4b94c",
+          "sha1": "47ad655baca3af27d92045666e50b5c1ea6c6777",
+          "md5": "6e77b65d5bb2fd86feb8b1471055087d"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "sonda-firebase-analytics-kotlin-sources.jar",
+          "url": "sonda-firebase-analytics-0.0.9-sources.jar",
+          "size": 8912,
+          "sha512": "626c8db99512403c7003e298b1c0b7d640f776e0c0483464b0c14bed2e1b2148b5cdee32b5e0e4906af45a9a8ba150047758bcd8b346c0dada36abd32360171f",
+          "sha256": "64d6c1f5a956d170b903fabc7b6a1682d318762f830874a9fe3e5868b00aa65c",
+          "sha1": "35e055899741108f30663baef0ffb908688a2017",
+          "md5": "e7a7eb53965dfa69ba3b2bf71434a385"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-android/0.0.9/sonda-firebase-analytics-android-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-android",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-android/0.0.9/sonda-firebase-analytics-android-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-android",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-android/0.0.9/sonda-firebase-analytics-android-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-android",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-iosarm64/0.0.9/sonda-firebase-analytics-iosarm64-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-iosarm64",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-iosarm64/0.0.9/sonda-firebase-analytics-iosarm64-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-iosarm64",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-iosarm64/0.0.9/sonda-firebase-analytics-iosarm64-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-iosarm64",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-iossimulatorarm64/0.0.9/sonda-firebase-analytics-iossimulatorarm64-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-iossimulatorarm64",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-iossimulatorarm64/0.0.9/sonda-firebase-analytics-iossimulatorarm64-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-iossimulatorarm64",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-iossimulatorarm64/0.0.9/sonda-firebase-analytics-iossimulatorarm64-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-iossimulatorarm64",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-jvm/0.0.9/sonda-firebase-analytics-jvm-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-jvm",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-jvm/0.0.9/sonda-firebase-analytics-jvm-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-jvm",
+        "version": "0.0.9"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../sonda-firebase-analytics-jvm/0.0.9/sonda-firebase-analytics-jvm-0.0.9.module",
+        "group": "com.tatotak.sonda",
+        "module": "sonda-firebase-analytics-jvm",
+        "version": "0.0.9"
+      }
+    }
+  ]
+}

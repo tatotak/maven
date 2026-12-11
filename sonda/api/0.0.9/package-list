@@ -1,0 +1,17 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+
+module:sonda-compose
+com.tatotak.sonda.compose
+module:sonda-core
+com.tatotak.sonda
+com.tatotak.sonda.api
+com.tatotak.sonda.api.consts
+module:sonda-firebase-analytics
+com.tatotak.sonda.firebase.analytics
+module:sonda-firebase-crashlytics
+com.tatotak.sonda.firebase.crashlytics
+module:sonda-firebase-performance
+com.tatotak.sonda.firebase.performance
+module:sonda-test
+com.tatotak.sonda

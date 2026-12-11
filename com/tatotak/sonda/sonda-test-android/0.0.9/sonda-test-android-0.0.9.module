@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../sonda-test/0.0.9/sonda-test-0.0.9.module",
+    "group": "com.tatotak.sonda",
+    "module": "sonda-test",
+    "version": "0.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-test.aar",
+          "url": "sonda-test-android-0.0.9.aar",
+          "size": 6848,
+          "sha512": "898b80d8a4c06d7a5c104f577059530ea19bc09ba59a42f958273abfaeba06e6c2af7b4877dcca2f996ab30f97ac41e0cf8ac72eaeb8962d51ad8e9d07f09c28",
+          "sha256": "a1f35b2852cd9ef949711e7ee070bc74296e6391e2dd0511c8317f2c56e216c4",
+          "sha1": "94f62deeb7eaf9b3ffbcd5280cc3709c202acf82",
+          "md5": "4410b7cc2d7ffedf628732abf3d68525"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.sonda",
+          "module": "sonda-core",
+          "version": {
+            "requires": "0.0.9"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonda-test.aar",
+          "url": "sonda-test-android-0.0.9.aar",
+          "size": 6848,
+          "sha512": "898b80d8a4c06d7a5c104f577059530ea19bc09ba59a42f958273abfaeba06e6c2af7b4877dcca2f996ab30f97ac41e0cf8ac72eaeb8962d51ad8e9d07f09c28",
+          "sha256": "a1f35b2852cd9ef949711e7ee070bc74296e6391e2dd0511c8317f2c56e216c4",
+          "sha1": "94f62deeb7eaf9b3ffbcd5280cc3709c202acf82",
+          "md5": "4410b7cc2d7ffedf628732abf3d68525"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "sonda-test-android-sources.jar",
+          "url": "sonda-test-android-0.0.9-sources.jar",
+          "size": 2614,
+          "sha512": "cd951f44b60c8a95908d46b9a94c4c5cd4b6511bfa70de891fd530414c15852db75094991cc3c161ebb7588a7dcea97278060a33ac67866384fd856b1b879c01",
+          "sha256": "b7dc752edf00adb9d996d40da3aac9d8b485e59c92d3fa70cc98f03f03577300",
+          "sha1": "bf45bfdb3b402342b88acd63618697a06ca69e62",
+          "md5": "48a39cd7406f77fe4c9cee85d8d6abd0"
+        }
+      ]
+    }
+  ]
+}
