@@ -38,7 +38,7 @@
             </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
-        <div class="library-version" id="library-version">0.0.16
+        <div class="library-version" id="library-version">0.0.17
         </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
@@ -110,7 +110,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="events.html">events</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="index.html">Event</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Events emitted so far, after the last <code class="lang-kotlin">runCurrent</code> / <code class="lang-kotlin">advanceTimeBy</code>.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="events.html">events</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="index.html">Event</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Every event emitted so far, awaited or not.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -119,7 +119,37 @@
       </div>
       <div data-togglable="FUNCTION">
         <h2 class="tableheader">Functions</h2>
-        <div class="table"><a data-name="-785944638%2FFunctions%2F-1310473772" anchor-label="send" id="-785944638%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
+        <div class="table"><a data-name="-360864583%2FFunctions%2F-1310473772" anchor-label="awaitEvent" id="-360864583%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":loop-test/commonMain" data-filterable-set=":loop-test/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="await-event.html"><span>await</span><wbr><span><span>Event</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-360864583%2FFunctions%2F-1310473772"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="await-event.html"><span class="token function">awaitEvent</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">Event</a></div><div class="brief "><p class="paragraph">Suspends until the next event not yet awaited, running virtual time meanwhile. Throws if the handler fails or finishes first.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1491905738%2FFunctions%2F-1310473772" anchor-label="expectNoEvents" id="1491905738%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":loop-test/commonMain" data-filterable-set=":loop-test/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="expect-no-events.html"><span>expect</span><wbr><span>No</span><wbr><span><span>Events</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1491905738%2FFunctions%2F-1310473772"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="expect-no-events.html"><span class="token function">expectNoEvents</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Runs the work due now, then fails if any event has not been awaited.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-785944638%2FFunctions%2F-1310473772" anchor-label="send" id="-785944638%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
           <div class="table-row table-row_content" data-filterable-current=":loop-test/commonMain" data-filterable-set=":loop-test/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">

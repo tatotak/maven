@@ -38,7 +38,7 @@
             </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
         </button>
         <div class="navigation-controls--break ui-kit_mobile-only"></div>
-        <div class="library-version" id="library-version">0.0.16
+        <div class="library-version" id="library-version">0.0.17
         </div>
         <div class="navigation-controls">
         <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
@@ -243,7 +243,22 @@
       </div>
       <div data-togglable="FUNCTION">
         <h2 class="tableheader">Functions</h2>
-        <div class="table"><a data-name="-994328699%2FFunctions%2F-1310473772" anchor-label="clear" id="-994328699%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
+        <div class="table"><a data-name="1281889744%2FFunctions%2F-1310473772" anchor-label="awaitState" id="1281889744%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":loop-test/commonMain" data-filterable-set=":loop-test/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="await-state.html"><span>await</span><wbr><span><span>State</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1281889744%2FFunctions%2F-1310473772"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">suspend </span><span class="token keyword">fun </span><a href="await-state.html"><span class="token function">awaitState</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">timeout<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.time/-duration/index.html">Duration</a><span class="token operator"> = </span>10.seconds<span class="token punctuation">, </span></span><span class="parameter ">predicate<span class="token operator">: </span><span class="token punctuation">(</span><a href="index.html">State</a><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator"> = </span>{ true }</span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">State</a></div><div class="brief "><p class="paragraph">The next new state not yet awaited. Every state is returned once, in order, even one set before the call; <a href="await-state.html">predicate</a> skips states until one matches. In <code class="lang-kotlin">runTest</code>, <a href="await-state.html">timeout</a> is virtual time: a wait that can't come true fails at once, naming the latest state.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-994328699%2FFunctions%2F-1310473772" anchor-label="clear" id="-994328699%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
           <div class="table-row table-row_content" data-filterable-current=":loop-test/commonMain" data-filterable-set=":loop-test/commonMain">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
@@ -254,6 +269,21 @@
               <div>
                 <div class="title">
                   <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="clear.html"><span class="token function">clear</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1065438516%2FFunctions%2F-1310473772" anchor-label="expectNoStates" id="-1065438516%2FFunctions%2F-1310473772" data-filterable-set=":loop-test/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":loop-test/commonMain" data-filterable-set=":loop-test/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="expect-no-states.html"><span>expect</span><wbr><span>No</span><wbr><span><span>States</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1065438516%2FFunctions%2F-1310473772"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":loop-test/commonMain"><div class="symbol monospace"><span class="token keyword">fun </span><a href="expect-no-states.html"><span class="token function">expectNoStates</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Fails if a new state was set and not awaited yet.</p></div></div></div>
                 </div>
               </div>
             </div>

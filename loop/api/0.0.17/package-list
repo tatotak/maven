@@ -1,0 +1,12 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+
+module:loop-compose
+com.tatotak.loop.compose
+module:loop-core
+com.tatotak.loop
+com.tatotak.loop.plugin
+module:loop-lifecycle
+com.tatotak.loop.lifecycle
+module:loop-test
+com.tatotak.loop.test
