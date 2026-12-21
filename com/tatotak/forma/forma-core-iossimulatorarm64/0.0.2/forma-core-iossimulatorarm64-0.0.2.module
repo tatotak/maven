@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-core/0.0.2/forma-core-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-core",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-core-iosSimulatorArm64Main.klib",
+          "url": "forma-core-iossimulatorarm64-0.0.2.klib",
+          "size": 25168,
+          "sha512": "f1d28317b3d15f7b06fcd5899638beb038fc6c0106b8132030ced4500426d8e5f1ac832983518e3888a467da6db3248fa68d2288af9aef8c5807d06465cd9aa7",
+          "sha256": "a84f5f64eebefd4e536ce323f82f64da3fb59adbc23c16e4870c1def29196f9d",
+          "sha1": "bfca5ac2aa7fe150fb3c0a49a875452fb48c51ac",
+          "md5": "6d51235efd162cc85dac6e8328b459b5"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "forma-core-iossimulatorarm64-sources.jar",
+          "url": "forma-core-iossimulatorarm64-0.0.2-sources.jar",
+          "size": 7885,
+          "sha512": "f99059b26fc975526fe72257c044be1b16d2b897a337b67db4066f2f0daceb6e363fb3d32c182eb2504dcdffaaf2527b622ee6bda94b8826f6588cba201a7884",
+          "sha256": "908e30e87273aeea466ece0a470e94bc6d69b491131eae79ae8271cd75203d59",
+          "sha1": "da104b61204be20c3301ba084754a734ce4be832",
+          "md5": "32fbfe75574b05511c5bb44dec577062"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-core-iossimulatorarm64-metadata.jar",
+          "url": "forma-core-iossimulatorarm64-0.0.2-metadata.jar",
+          "size": 2802,
+          "sha512": "3a6a3bb1836335bd456e73d0c4960f83e79077e8cf69b1f0fd737cd7a3ce7647a7a27e76d7b2cca40a2d8b4b88ecbfabccdf0f18b1794a60345779abe33077e9",
+          "sha256": "e9ba54a37d181e5497313a03785e47a91f984674149e2e686841f5cce323082e",
+          "sha1": "ec454a3a014006d03e84a3ac0b6517e3e06dad1d",
+          "md5": "244d0fb0826de789b00df3e024f06e13"
+        }
+      ]
+    }
+  ]
+}

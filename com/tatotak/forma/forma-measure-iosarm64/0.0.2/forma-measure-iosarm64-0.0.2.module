@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-measure/0.0.2/forma-measure-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-measure",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-measure-iosArm64Main.klib",
+          "url": "forma-measure-iosarm64-0.0.2.klib",
+          "size": 40518,
+          "sha512": "22d7d8766992aed947e5111f94f7f3037a5124e233eb572eda21293f4f580bb1b6ba21181d63bca118dcb6c99808f7eb93a44bd97c7fb86e88354290b4032bd5",
+          "sha256": "08ec5d5c70b7f91b27fec2b8295c8d495339661bcd0bb2d6a0348dff14fa6c5e",
+          "sha1": "6a96e9ffa8f7540928a4a7df28b6746bf2be898e",
+          "md5": "384b13faaf794d73501fda4a067c9a36"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "forma-measure-iosarm64-sources.jar",
+          "url": "forma-measure-iosarm64-0.0.2-sources.jar",
+          "size": 8810,
+          "sha512": "dc318d44bcc18fae92d40de0765c5406009dd872e92728504b9c959a39d3218b7a2cc040c2a795b9ad3bdae6074e7e6a99bb90cd5f85840d2824b3e92ba40180",
+          "sha256": "f48139094e303604ee0f6d9211d75622e4c6484134a13eb14fed590c800fd124",
+          "sha1": "27e0e365be003ae14006fcadb18fab18ae978968",
+          "md5": "62da23a9b222c444a30c6181dcfb8705"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-measure-iosarm64-metadata.jar",
+          "url": "forma-measure-iosarm64-0.0.2-metadata.jar",
+          "size": 4247,
+          "sha512": "7650ab47fd29538d59e27b8e3e67bcbea9015e67069fce2d6f80ca6ec035226cf64ecbc32175ccba2e9fd6a20249fbc4b4196b7d66416a8cc0b188fe96ea62ed",
+          "sha256": "5ac5a426b9717d4e35fdfbe452fe684e19a1348c34a92a9ffdbfc0e68e721aca",
+          "sha1": "5783250e3ea9230781c459fcf84ebd6383e4c31a",
+          "md5": "6b81f21720314f3216af74b9fb34f6da"
+        }
+      ]
+    }
+  ]
+}

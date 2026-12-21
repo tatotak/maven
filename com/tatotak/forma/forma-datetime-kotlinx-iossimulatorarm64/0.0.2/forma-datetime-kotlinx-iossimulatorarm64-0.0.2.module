@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-datetime-kotlinx/0.0.2/forma-datetime-kotlinx-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-datetime-kotlinx",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-kotlinx-iosSimulatorArm64Main.klib",
+          "url": "forma-datetime-kotlinx-iossimulatorarm64-0.0.2.klib",
+          "size": 11467,
+          "sha512": "7f754a4761633bafd1aec9c591cf0499d15e61fc082354009d32a0f967b5ea4b1013a5764219808b0fd7278f5d6946228ff2d892c995fabe5b469032ca0f3a19",
+          "sha256": "0837f9ca5a7bd130999662edfdfa65ebf7183a46e865183623c081de25454179",
+          "sha1": "a8f1bf9242e828fd24d1eb48cdffcf5e26b2420b",
+          "md5": "c37ea02e05c7e62f969419519bb46cc1"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "forma-datetime-kotlinx-iossimulatorarm64-sources.jar",
+          "url": "forma-datetime-kotlinx-iossimulatorarm64-0.0.2-sources.jar",
+          "size": 3524,
+          "sha512": "4b6d9b635b795c09038dae797bdc1677edfafdbdb9ebe920117c7d732dc7cde9234ac52fb657241ab044a31dd20e3780271afe441de0bb69a31e8fd2ae9df547",
+          "sha256": "12f3c379ed168cf4dd7563727b32dfc2a068bfa8b0f0544e7d0991da19a2ca7d",
+          "sha1": "fdb190bf630dae1475488cec1530c359443376f7",
+          "md5": "f845ae7f5af160e923afa770c6421cb8"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-kotlinx-iossimulatorarm64-metadata.jar",
+          "url": "forma-datetime-kotlinx-iossimulatorarm64-0.0.2-metadata.jar",
+          "size": 2443,
+          "sha512": "a538af214947dd98a911f6b620f31aa371040133daac74886f03af28e915574e1f927cb3e3549f90137f804b930f7bd28c14d574cdfce73d6cee3fdc1c054918",
+          "sha256": "a1b88653be9ab6874104e23f080bd20556129b4876410f340d49d19527e04eb8",
+          "sha1": "cf95f08534fc6eb1ad5e198c0269173ef255d47c",
+          "md5": "2a75166b8726ebe21cf4cff2c99c2bf7"
+        }
+      ]
+    }
+  ]
+}

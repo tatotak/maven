@@ -1,0 +1,240 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tatotak.forma",
+    "module": "forma-list-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-list",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-list-compose-metadata.jar",
+          "url": "forma-list-compose-0.0.2.jar",
+          "size": 2411,
+          "sha512": "3e1041014a8145ebb99525bc913ea82ea943c8844c0c3e25d0ebaf8d91a3979e4cdc55cd7cc3d902606d03a873398c2c369395f344a354417ab8e3541d759396",
+          "sha256": "1af6e98ba19b6827d8f2cd8525140c55f9525c40354eb420802bf937d3ada42d",
+          "sha1": "1c807b879377d9dc4bd509ef3ea8fd2d1f398645",
+          "md5": "c4929165c971dca370f6f5fe32f686d1"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "forma-list-compose-kotlin-sources.jar",
+          "url": "forma-list-compose-0.0.2-sources.jar",
+          "size": 1599,
+          "sha512": "0536ad853698e75624acfbc5a26c38887c5785203076fb1b402ed2fb1ec44b33e4f12fa2b96b77649683cdf847ef2779b79f8ce1d4b8152eb2d43795996e88c8",
+          "sha256": "eebbe9ea3451ce4a3e1efe69b8d228b059418b2bcc17152e593fc52b20d9ec94",
+          "sha1": "533dbc395e1cc20fb6ae1efb46f704498c0fbb47",
+          "md5": "0898c39656aef38a00ff4f5a86373d31"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-android/0.0.2/forma-list-compose-android-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-android",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-android/0.0.2/forma-list-compose-android-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-android",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-android/0.0.2/forma-list-compose-android-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-android",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-iosarm64/0.0.2/forma-list-compose-iosarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-iosarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-iosarm64/0.0.2/forma-list-compose-iosarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-iosarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-iosarm64/0.0.2/forma-list-compose-iosarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-iosarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-iossimulatorarm64/0.0.2/forma-list-compose-iossimulatorarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-iossimulatorarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-iossimulatorarm64/0.0.2/forma-list-compose-iossimulatorarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-iossimulatorarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-list-compose-iossimulatorarm64/0.0.2/forma-list-compose-iossimulatorarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-list-compose-iossimulatorarm64",
+        "version": "0.0.2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-datetime-kotlinx/0.0.2/forma-datetime-kotlinx-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-datetime-kotlinx",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-kotlinx.aar",
+          "url": "forma-datetime-kotlinx-android-0.0.2.aar",
+          "size": 5068,
+          "sha512": "db4dfa98caedd80ea57efd707789881e0ab243b15ba5b32245b4566ee88af59b5fb730b372e86018cc79e79d0fe0ac55d868e41068c92a4fce44c13db758a2ea",
+          "sha256": "1626fc775016e110011b170ae58047d4eab4a7300f89e262f98de2c839c4f4af",
+          "sha1": "945ad85ebf4efc3d214f97928d341a2af8f1d5e3",
+          "md5": "12334344569efbd77fed0d7e19574d06"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-kotlinx.aar",
+          "url": "forma-datetime-kotlinx-android-0.0.2.aar",
+          "size": 5068,
+          "sha512": "db4dfa98caedd80ea57efd707789881e0ab243b15ba5b32245b4566ee88af59b5fb730b372e86018cc79e79d0fe0ac55d868e41068c92a4fce44c13db758a2ea",
+          "sha256": "1626fc775016e110011b170ae58047d4eab4a7300f89e262f98de2c839c4f4af",
+          "sha1": "945ad85ebf4efc3d214f97928d341a2af8f1d5e3",
+          "md5": "12334344569efbd77fed0d7e19574d06"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-datetime-kotlinx-android-sources.jar",
+          "url": "forma-datetime-kotlinx-android-0.0.2-sources.jar",
+          "size": 3524,
+          "sha512": "4d7ed36b5da6fc7314909e9abe40fd7a2e20b11cca8431444ad9ec78045777dbe8cb5a767821f9c5a51c31af4488caac92dd2c93f89f8448ef2c6a37c12ca3cb",
+          "sha256": "5f4e6618098eaa8d568402c2af408185235235b0bc6b30e2d91a90826a508506",
+          "sha1": "58f5531d26a244974d282e26da06eb84e9be37d6",
+          "md5": "a875b0312def08ebd94a033a53660643"
+        }
+      ]
+    }
+  ]
+}

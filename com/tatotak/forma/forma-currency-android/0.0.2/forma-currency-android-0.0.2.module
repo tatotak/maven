@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-currency/0.0.2/forma-currency-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-currency",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency.aar",
+          "url": "forma-currency-android-0.0.2.aar",
+          "size": 12976,
+          "sha512": "6133e77c9beedcfb6cb2deba57d1565d94a08251c95223260bb4306be5eedcafe51f7c75fff53e18c2ced220afa02927a1dafc85421e74fe94b62bf81735a34b",
+          "sha256": "84ac19431e496d89ea4abbeeb31c589768b17997f333ab63cc157239696e1259",
+          "sha1": "57042e1274fc1839e5c94313c3b3318b9d1fbd8b",
+          "md5": "d5efae1bc7d1f016122d2d1dd1327384"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency.aar",
+          "url": "forma-currency-android-0.0.2.aar",
+          "size": 12976,
+          "sha512": "6133e77c9beedcfb6cb2deba57d1565d94a08251c95223260bb4306be5eedcafe51f7c75fff53e18c2ced220afa02927a1dafc85421e74fe94b62bf81735a34b",
+          "sha256": "84ac19431e496d89ea4abbeeb31c589768b17997f333ab63cc157239696e1259",
+          "sha1": "57042e1274fc1839e5c94313c3b3318b9d1fbd8b",
+          "md5": "d5efae1bc7d1f016122d2d1dd1327384"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-currency-android-sources.jar",
+          "url": "forma-currency-android-0.0.2-sources.jar",
+          "size": 5029,
+          "sha512": "8754bc3e583a0771490ed2429bb6e80bfb6a8daab023c3d551d32e87de8d1fc3729fa0b7d3a0ab0f31cc2590a21724f12a1171368ee823586840d44f0c7dd01b",
+          "sha256": "ad4574f3b14b993c6e4065ca5790cc17328f703f587fd508b18d6405b4e6bef0",
+          "sha1": "553cc8258e49f858ccb8d298fe676852633fcb99",
+          "md5": "eddf6f0a83bf70a20990c9739cc948e5"
+        }
+      ]
+    }
+  ]
+}

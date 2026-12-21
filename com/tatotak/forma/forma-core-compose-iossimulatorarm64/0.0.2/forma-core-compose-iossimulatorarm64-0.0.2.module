@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-core-compose/0.0.2/forma-core-compose-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-core-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-core-compose-iosSimulatorArm64Main.klib",
+          "url": "forma-core-compose-iossimulatorarm64-0.0.2.klib",
+          "size": 8859,
+          "sha512": "b1f50fd44b0fbca6bd54300d3ed3b62b3d614251d55b37c565b273509a1dc9d5577e468ab0112bf52bdb0ab44f96da2295bbc1810a3a82b0a9efc9875847a1a8",
+          "sha256": "a18965082123051a96ee5b887b85c7f2c2d6db9f917140a1b364b800988eba39",
+          "sha1": "2010277ba3d8b88d21fb67b0352fbaba0f7a5815",
+          "md5": "dda556c4ad33ebd5115ffda98e3ef517"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "forma-core-compose-iossimulatorarm64-sources.jar",
+          "url": "forma-core-compose-iossimulatorarm64-0.0.2-sources.jar",
+          "size": 2591,
+          "sha512": "5f47f6842418e71ee9b8041b7d641cf0b0f2be04443b8e9067111c0d24500bb43211691fc72051658755b22736d1a7f074e288625db547e7f0016edccda19f99",
+          "sha256": "1bb6ef1025fd8eba6e03650d97b4590d2ddf96cda672d3046ccec65b814ce0b6",
+          "sha1": "9967c261ac9f6ebcb1dee31179b2d6e6f558fee7",
+          "md5": "cb09f554c996478e86747b9263740ebf"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-core-compose-iossimulatorarm64-metadata.jar",
+          "url": "forma-core-compose-iossimulatorarm64-0.0.2-metadata.jar",
+          "size": 2450,
+          "sha512": "39c08384684788bf8328c335040002cb7a129dc442df43c82b09df64196747d94aed4c532e843ffee6084581104e813229b538ce50a18f486ba11658423b58e0",
+          "sha256": "cca92b8941e6f7f92d36e3c0e1f435b2ac81ca9bce3b18d249f1f7801ecf342e",
+          "sha1": "a1fca0d62ded6abea5c678fcdfb2321533499893",
+          "md5": "7ab8fd2b856aae3afb5c36a71832db2a"
+        }
+      ]
+    }
+  ]
+}

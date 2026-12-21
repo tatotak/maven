@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-currency-compose/0.0.2/forma-currency-compose-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-currency-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-currency",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency-compose-iosSimulatorArm64Main.klib",
+          "url": "forma-currency-compose-iossimulatorarm64-0.0.2.klib",
+          "size": 5915,
+          "sha512": "223cb71c9af595436a3ca3c0cc04c0177c3bc2ff4bd69283152c1cb46b350a78ba299b2e25a8a1cf2ebf1cc104d2782596c5646599e2492f7fc761ae1ca138e0",
+          "sha256": "7643d8e1fd78663d251b9a848761ac688a0f886bb4c01c8fddda950cb88500ac",
+          "sha1": "475f0f079b6d7870208b588f64ec1ae9f3880436",
+          "md5": "b014f051c4d071d788127d1e8f6565bd"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "forma-currency-compose-iossimulatorarm64-sources.jar",
+          "url": "forma-currency-compose-iossimulatorarm64-0.0.2-sources.jar",
+          "size": 1634,
+          "sha512": "15cae4b87371b8a2bd508b92d49648a77cf9ad28f49cecbd5407d0344c3e06af99f65509fdcd7417810e45075b3ba51c08b2d9fa932d4da7bed2add0091af31e",
+          "sha256": "ed8f0dda221abf7f259f67fe4331553d9d8e22378289f02f64daed698af3ba88",
+          "sha1": "884d48a6ed3f4e5ab9bfac60062c966891061fc0",
+          "md5": "fb12237b92d3e9321f30a6c231d00b87"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-currency",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency-compose-iossimulatorarm64-metadata.jar",
+          "url": "forma-currency-compose-iossimulatorarm64-0.0.2-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

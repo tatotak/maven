@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-datetime-compose/0.0.2/forma-datetime-compose-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-datetime-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-compose-iosArm64Main.klib",
+          "url": "forma-datetime-compose-iosarm64-0.0.2.klib",
+          "size": 9693,
+          "sha512": "2c562587226822bbe19113062bede5f69b62e7b3f328ce247f9b300ac3398e14f834142a15df458caa9f62783e2dc620512d689bcf52eb41082eb7c8dc01b083",
+          "sha256": "93e3db65f3b446da60d078363a9f0e2b01ce9737f21c591e5d334ab638307e44",
+          "sha1": "608ad979af9efb3c16a663f1b021d3be6ccbdc58",
+          "md5": "115b5b65e9eba6723eeda463938644c9"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "forma-datetime-compose-iosarm64-sources.jar",
+          "url": "forma-datetime-compose-iosarm64-0.0.2-sources.jar",
+          "size": 3282,
+          "sha512": "aae24cdaab429fd94d8fb80848d7da2165903567781b19f7e165d452d21f0d4f7a6f353739f95f681a86143bec65b679b2a6001615f39a07791a4d8d9fcc0755",
+          "sha256": "74a2914436ebab027f5dca52f0f29974efc797430b1d0155ac63b9aa11f22361",
+          "sha1": "f6ae40a3ac51ceee149b9545a3aa4c3daac45a2c",
+          "md5": "b680bf9b5fa0e264e4edc6faa2026356"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-compose-iosarm64-metadata.jar",
+          "url": "forma-datetime-compose-iosarm64-0.0.2-metadata.jar",
+          "size": 2483,
+          "sha512": "53459327a06386681609ca0955773b1df1ecec48e523138e8024967a2430869d3a36760043061a19bfce045e13868d72697f7896cce7c0a37fa0b31914a534f9",
+          "sha256": "5edc7dbe0f7b4f3b369aa4bac43536d07d001fda1054e2c82350b50b6bcf208d",
+          "sha1": "02e1fa2ef2a9148bfe3cd2bc6c8bf1754c2c98be",
+          "md5": "44b2c58b6d90f6934aaca0a097c34c6e"
+        }
+      ]
+    }
+  ]
+}

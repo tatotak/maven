@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-measure/0.0.2/forma-measure-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-measure",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-measure.aar",
+          "url": "forma-measure-android-0.0.2.aar",
+          "size": 19038,
+          "sha512": "d3e97c111b87c42e72adfdcbfffa0d2ba6d997e0e8cd318e7a646b87552f51da4e24872d52b5cdc467d2982d3aee42da0392c631ea2f8e432b8a54379afd05da",
+          "sha256": "1f65882a26499adc2d46fac0207be9bc42a5e0908036b5126fab529e19a580b6",
+          "sha1": "4a07f08473080553a05c50e7e1dd21ebed33f4f4",
+          "md5": "af1eb8bc560205b825cede91def7b8d4"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-measure.aar",
+          "url": "forma-measure-android-0.0.2.aar",
+          "size": 19038,
+          "sha512": "d3e97c111b87c42e72adfdcbfffa0d2ba6d997e0e8cd318e7a646b87552f51da4e24872d52b5cdc467d2982d3aee42da0392c631ea2f8e432b8a54379afd05da",
+          "sha256": "1f65882a26499adc2d46fac0207be9bc42a5e0908036b5126fab529e19a580b6",
+          "sha1": "4a07f08473080553a05c50e7e1dd21ebed33f4f4",
+          "md5": "af1eb8bc560205b825cede91def7b8d4"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-measure-android-sources.jar",
+          "url": "forma-measure-android-0.0.2-sources.jar",
+          "size": 8260,
+          "sha512": "581790b5f4cb1a291797cf856a0763bad9c8033fa83b3adb1a3ae5eedaa6d4c7a6ed83c4f3fcac6963a51ae56f07b85bc143a49f752c44ce31f23cad2f1af414",
+          "sha256": "baa1f908bc4e793295989b129029eaf10766a5186ac3ad0f06ee5bdba632e920",
+          "sha1": "6708d1672844b25003e618172d3f767c14f497b8",
+          "md5": "d85a925b3123a75ca440f782f3787a6b"
+        }
+      ]
+    }
+  ]
+}

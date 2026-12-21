@@ -1,0 +1,226 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.tatotak.forma",
+    "module": "forma-currency",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency-metadata.jar",
+          "url": "forma-currency-0.0.2.jar",
+          "size": 3249,
+          "sha512": "fb08013c22c97437ee687329fea083734c5c8e42ef40a63a8fb784796b80803135138d2ed114a11cdf24482ae14f2371f124fc48958211b1d3496eb3ec8c7d84",
+          "sha256": "e62ea95aaa291719f3d4ae68424342eca670833bc2b5f635fc0532ec1f800891",
+          "sha1": "a9805f3f7c947ac9ffe72c40832d1a71ae7823dc",
+          "md5": "f6213441bebaff6b2b2a6418606b0f5f"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "forma-currency-kotlin-sources.jar",
+          "url": "forma-currency-0.0.2-sources.jar",
+          "size": 5279,
+          "sha512": "4b8f306b81dd2c7d6ce90440ea1245a8cf635a42d6660b03e7fc883f23c500e43775b6cfd9532f19313d850625e32571ca04c176a9f22f3543e6156f91fc4764",
+          "sha256": "7b8583e0af1d67ff97143e8f7590ff7bc37390619fd05cf743a49e6bea9c6782",
+          "sha1": "01a24f399f5cdd88ab3ffbb686d1cc5125ec8912",
+          "md5": "328b96900c3dd2ef7fd17779414fd4a1"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../forma-currency-android/0.0.2/forma-currency-android-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-android",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../forma-currency-android/0.0.2/forma-currency-android-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-android",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../forma-currency-android/0.0.2/forma-currency-android-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-android",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-currency-iosarm64/0.0.2/forma-currency-iosarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-iosarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-currency-iosarm64/0.0.2/forma-currency-iosarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-iosarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-currency-iosarm64/0.0.2/forma-currency-iosarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-iosarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-currency-iossimulatorarm64/0.0.2/forma-currency-iossimulatorarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-iossimulatorarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-currency-iossimulatorarm64/0.0.2/forma-currency-iossimulatorarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-iossimulatorarm64",
+        "version": "0.0.2"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../forma-currency-iossimulatorarm64/0.0.2/forma-currency-iossimulatorarm64-0.0.2.module",
+        "group": "com.tatotak.forma",
+        "module": "forma-currency-iossimulatorarm64",
+        "version": "0.0.2"
+      }
+    }
+  ]
+}

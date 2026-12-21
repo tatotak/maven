@@ -1,0 +1,161 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-datetime-compose/0.0.2/forma-datetime-compose-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-datetime-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-compose.aar",
+          "url": "forma-datetime-compose-android-0.0.2.aar",
+          "size": 7473,
+          "sha512": "7beb17d2ba1afff3a16c5ba66e038927de39e227c7269c7ca5dfe3b60ae332eb123633755b648533c3e46f80a8275ceeed6b90644df15e49be4692827be4d6b4",
+          "sha256": "cf5e27a1d707d4e43dccc8e921cbb542b59ca4b8d35dbc96084499f1fe8c06fa",
+          "sha1": "a288e4da8db280b2eb0fc71d9439216b9c88cc8b",
+          "md5": "2bc6d1f91e7208eb425184a1e25528f5"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-datetime",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-datetime-compose.aar",
+          "url": "forma-datetime-compose-android-0.0.2.aar",
+          "size": 7473,
+          "sha512": "7beb17d2ba1afff3a16c5ba66e038927de39e227c7269c7ca5dfe3b60ae332eb123633755b648533c3e46f80a8275ceeed6b90644df15e49be4692827be4d6b4",
+          "sha256": "cf5e27a1d707d4e43dccc8e921cbb542b59ca4b8d35dbc96084499f1fe8c06fa",
+          "sha1": "a288e4da8db280b2eb0fc71d9439216b9c88cc8b",
+          "md5": "2bc6d1f91e7208eb425184a1e25528f5"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-datetime-compose-android-sources.jar",
+          "url": "forma-datetime-compose-android-0.0.2-sources.jar",
+          "size": 3494,
+          "sha512": "c3accdd823ce3e22b617be34d7112552db66b456f69970f9717bc1c9eeeb90693092e515150ef1cfbb3702a9be15a64c37215b65c5d40c1d4827861cd4ace2c3",
+          "sha256": "72b85c433ffd9c5abab638e6ca8d54a001b21dc2b9abb8300a06a9dad759e651",
+          "sha1": "218c5fa1ba187d52a1d557ea998ed8a0d29c1795",
+          "md5": "45b2a9cf954f54774791856a8672545d"
+        }
+      ]
+    }
+  ]
+}

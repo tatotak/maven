@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-relativetime/0.0.2/forma-relativetime-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-relativetime",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-relativetime.aar",
+          "url": "forma-relativetime-android-0.0.2.aar",
+          "size": 8996,
+          "sha512": "80fefdf174a2b7aa02b24db5177836bc250b57edf974b9bc2393e0b1ae3d68403df9cf8dbcffac3bb69bda01d43efe237fbce3cc7fd3683fa6c9710c4ce735ff",
+          "sha256": "b08814fbc45296ff0ef3a53cb29a222231c4bd000a84bc61b83c78f923a991ea",
+          "sha1": "2d20390185cacbb602c6fe03cfbb7490c7d0ae42",
+          "md5": "63e036bc6a11dac8f914f64c984e611d"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-relativetime.aar",
+          "url": "forma-relativetime-android-0.0.2.aar",
+          "size": 8996,
+          "sha512": "80fefdf174a2b7aa02b24db5177836bc250b57edf974b9bc2393e0b1ae3d68403df9cf8dbcffac3bb69bda01d43efe237fbce3cc7fd3683fa6c9710c4ce735ff",
+          "sha256": "b08814fbc45296ff0ef3a53cb29a222231c4bd000a84bc61b83c78f923a991ea",
+          "sha1": "2d20390185cacbb602c6fe03cfbb7490c7d0ae42",
+          "md5": "63e036bc6a11dac8f914f64c984e611d"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-relativetime-android-sources.jar",
+          "url": "forma-relativetime-android-0.0.2-sources.jar",
+          "size": 4050,
+          "sha512": "f54817157df3db65eadcfc05ac2baec131de73b58fb0d14b2edfc3f4c96fc6e8210378a6fb5c885bfc1b475a3a8bb3363131c4f8cb57c071c38ccb107b7a8fed",
+          "sha256": "8f1cd08cc411d0dfbadc5cc4ffd7a1dd93a45ce34da8b0ba990af1dc3dd103ab",
+          "sha1": "5d1974fe9566cc57a66a2cb273c5ba2869209b48",
+          "md5": "3dd5fbfce0f39a28ab7485a02a2ec9cc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>com.tatotak.forma</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    Forma
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.0.2
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":forma-core/androidMain">android</button>
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":forma-core/commonMain">common</button>
+                <button class="platform-tag platform-selector native-like" data-active="" aria-pressed="true" data-filter=":forma-core/iosMain">ios</button>
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":forma-core/jvmMain">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":forma-core/androidMain" data-filter=":forma-core/androidMain">
+                                <span class="checkbox--icon"></span>
+                                android
+                            </label>
+                        </li>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":forma-core/commonMain" data-filter=":forma-core/commonMain">
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                        <li role="option" class="dropdown--option platform-selector-option native-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":forma-core/iosMain" data-filter=":forma-core/iosMain">
+                                <span class="checkbox--icon"></span>
+                                ios
+                            </label>
+                        </li>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":forma-core/jvmMain" data-filter=":forma-core/jvmMain">
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Forma
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="forma-core::com.tatotak.forma////PointingToDeclaration//2034767696">
+  <div class="breadcrumbs"><a href="../index.html">forma-core</a><span class="delimiter">/</span><span class="current">com.tatotak.forma</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-482157570%2FClasslikes%2F-133379366" anchor-label="Capitalization" id="-482157570%2FClasslikes%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-capitalization/index.html"><span><span>Capitalization</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-482157570%2FClasslikes%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-capitalization/index.html">Capitalization</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-capitalization/index.html">Capitalization</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Where the text goes, so the locale can capitalize it: ICU <code class="lang-kotlin">DisplayContext</code>, iOS <code class="lang-kotlin">formattingContext</code>. Only the contexts both platforms print alike.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2023264215%2FClasslikes%2F2034767696" anchor-label="Decimal" id="2023264215%2FClasslikes%2F2034767696" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-decimal/index.html"><span><span>Decimal</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2023264215%2FClasslikes%2F2034767696"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":forma-core/androidMain" data-filterable-set=":forma-core/androidMain" data-active="" data-toggle=":forma-core/androidMain">android</button><button class="platform-bookmark" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain" data-toggle=":forma-core/commonMain">common</button><button class="platform-bookmark" data-filterable-current=":forma-core/iosMain" data-filterable-set=":forma-core/iosMain" data-toggle=":forma-core/iosMain">ios</button><button class="platform-bookmark" data-filterable-current=":forma-core/jvmMain" data-filterable-set=":forma-core/jvmMain" data-toggle=":forma-core/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-togglable=":forma-core/androidMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">typealias </span><a href="-decimal/index.html">Decimal</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/math/BigDecimal.html">BigDecimal</a></div><div class="symbol monospace"><span class="token keyword">typealias </span><a href="-decimal/index.html">Decimal</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/math/BigDecimal.html">BigDecimal</a></div><div class="brief "><p class="paragraph">The platform's own exact decimal: <code class="lang-kotlin">java.math.BigDecimal</code> on Android and the JVM, <code class="lang-kotlin">NSDecimalNumber</code> on iOS. Pass the platform's value as it is. Shared code builds one with <a href="decimal-of.html">decimalOf</a>.</p></div></div><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">class </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph">The platform's own exact decimal: <code class="lang-kotlin">java.math.BigDecimal</code> on Android and the JVM, <code class="lang-kotlin">NSDecimalNumber</code> on iOS. Pass the platform's value as it is. Shared code builds one with <a href="decimal-of.html">decimalOf</a>.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/iosMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">typealias </span><a href="-decimal/index.html">Decimal</a><span class="token operator"> = </span><span data-unresolved-link="platform.Foundation/NSDecimalNumber///PointingToDeclaration/">NSDecimalNumber</span></div><div class="symbol monospace"><span class="token keyword">typealias </span><a href="-decimal/index.html">Decimal</a><span class="token operator"> = </span><span data-unresolved-link="platform.Foundation/NSDecimalNumber///PointingToDeclaration/">NSDecimalNumber</span></div><div class="brief "><p class="paragraph">The platform's own exact decimal: <code class="lang-kotlin">java.math.BigDecimal</code> on Android and the JVM, <code class="lang-kotlin">NSDecimalNumber</code> on iOS. Pass the platform's value as it is. Shared code builds one with <a href="decimal-of.html">decimalOf</a>.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/jvmMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">typealias </span><a href="-decimal/index.html">Decimal</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/math/BigDecimal.html">BigDecimal</a></div><div class="symbol monospace"><span class="token keyword">typealias </span><a href="-decimal/index.html">Decimal</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/math/BigDecimal.html">BigDecimal</a></div><div class="brief "><p class="paragraph">The platform's own exact decimal: <code class="lang-kotlin">java.math.BigDecimal</code> on Android and the JVM, <code class="lang-kotlin">NSDecimalNumber</code> on iOS. Pass the platform's value as it is. Shared code builds one with <a href="decimal-of.html">decimalOf</a>.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="176933472%2FClasslikes%2F2034767696" anchor-label="Locale" id="176933472%2FClasslikes%2F2034767696" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-locale/index.html"><span><span>Locale</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="176933472%2FClasslikes%2F2034767696"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":forma-core/androidMain" data-filterable-set=":forma-core/androidMain" data-active="" data-toggle=":forma-core/androidMain">android</button><button class="platform-bookmark" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain" data-toggle=":forma-core/commonMain">common</button><button class="platform-bookmark" data-filterable-current=":forma-core/iosMain" data-filterable-set=":forma-core/iosMain" data-toggle=":forma-core/iosMain">ios</button><button class="platform-bookmark" data-filterable-current=":forma-core/jvmMain" data-filterable-set=":forma-core/jvmMain" data-toggle=":forma-core/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-togglable=":forma-core/androidMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">typealias </span><a href="-locale/index.html">Locale</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/util/Locale.html">java.util.Locale</a></div><div class="symbol monospace"><span class="token keyword">typealias </span><a href="-locale/index.html">Locale</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/util/Locale.html">java.util.Locale</a></div><div class="brief "><p class="paragraph">The platform's own locale: <code class="lang-kotlin">java.util.Locale</code> on Android and the JVM, <code class="lang-kotlin">NSLocale</code> on iOS. Pass the platform's value as it is; common code can't build one.</p></div></div><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">class </span><a href="-locale/index.html">Locale</a></div><div class="brief "><p class="paragraph">The platform's own locale: <code class="lang-kotlin">java.util.Locale</code> on Android and the JVM, <code class="lang-kotlin">NSLocale</code> on iOS. Pass the platform's value as it is; common code can't build one.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/iosMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">typealias </span><a href="-locale/index.html">Locale</a><span class="token operator"> = </span><span data-unresolved-link="platform.Foundation/NSLocale///PointingToDeclaration/">NSLocale</span></div><div class="symbol monospace"><span class="token keyword">typealias </span><a href="-locale/index.html">Locale</a><span class="token operator"> = </span><span data-unresolved-link="platform.Foundation/NSLocale///PointingToDeclaration/">NSLocale</span></div><div class="brief "><p class="paragraph">The platform's own locale: <code class="lang-kotlin">java.util.Locale</code> on Android and the JVM, <code class="lang-kotlin">NSLocale</code> on iOS. Pass the platform's value as it is; common code can't build one.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/jvmMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">typealias </span><a href="-locale/index.html">Locale</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/util/Locale.html">java.util.Locale</a></div><div class="symbol monospace"><span class="token keyword">typealias </span><a href="-locale/index.html">Locale</a><span class="token operator"> = </span><a href="https://developer.android.com/reference/kotlin/java/util/Locale.html">java.util.Locale</a></div><div class="brief "><p class="paragraph">The platform's own locale: <code class="lang-kotlin">java.util.Locale</code> on Android and the JVM, <code class="lang-kotlin">NSLocale</code> on iOS. Pass the platform's value as it is; common code can't build one.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-609846445%2FClasslikes%2F-133379366" anchor-label="NumberOptions" id="-609846445%2FClasslikes%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-number-options/index.html"><span>Number</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-609846445%2FClasslikes%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-number-options/index.html">NumberOptions</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>precision<span class="token operator">: </span><a href="-precision/index.html">Precision</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>integerDigits<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>roundingMode<span class="token operator">: </span><a href="-rounding-mode/index.html">RoundingMode</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>grouping<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>roundingIncrement<span class="token operator">: </span><a href="-decimal/index.html">Decimal</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>multiplier<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>groupingSize<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>secondaryGroupingSize<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>decimalSeparatorAlwaysShown<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>positivePrefix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>positiveSuffix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>negativePrefix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>negativeSuffix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>paddingWidth<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>paddingCharacter<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char/index.html">Char</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>paddingPosition<span class="token operator">: </span><a href="-padding-position/index.html">PaddingPosition</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>pattern<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>symbols<span class="token operator">: </span><a href="-number-symbols/index.html">NumberSymbols</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">How a number is written, for numbers, money and units: the settings ICU's <code class="lang-kotlin">DecimalFormat</code> and <code class="lang-kotlin">NSNumberFormatter</code> share. A plain value, so one can be kept and reused.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="537686710%2FClasslikes%2F-133379366" anchor-label="NumberSymbols" id="537686710%2FClasslikes%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-number-symbols/index.html"><span>Number</span><wbr><span><span>Symbols</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="537686710%2FClasslikes%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="-number-symbols/index.html">NumberSymbols</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>decimalSeparator<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>groupingSeparator<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>currencyDecimalSeparator<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>currencyGroupingSeparator<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>minusSign<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>plusSign<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>percentSymbol<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>perMillSymbol<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>exponentSymbol<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>currencySymbol<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>internationalCurrencySymbol<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">The characters a locale writes inside a number, each replacing the locale's own: <code class="lang-kotlin">NumberSymbols(groupingSeparator = "'")</code> writes 1234.5 as "1'234.5" in <code class="lang-kotlin">en-US</code>. ICU <code class="lang-kotlin">DecimalFormatSymbols</code>, iOS <code class="lang-kotlin">NSNumberFormatter</code>'s symbol properties.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1581854738%2FClasslikes%2F-133379366" anchor-label="PaddingPosition" id="-1581854738%2FClasslikes%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-padding-position/index.html"><span>Padding</span><wbr><span><span>Position</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1581854738%2FClasslikes%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-padding-position/index.html">PaddingPosition</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-padding-position/index.html">PaddingPosition</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Where <a href="-number-options/padding-width.html">NumberOptions.paddingWidth</a> pads, around the prefix and suffix: "-" and "€" in "-€5".</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="307138954%2FClasslikes%2F-133379366" anchor-label="Precision" id="307138954%2FClasslikes%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-precision/index.html"><span><span>Precision</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="307138954%2FClasslikes%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">sealed </span><span class="token keyword">interface </span><a href="-precision/index.html">Precision</a></div><div class="brief "><p class="paragraph">How many digits a number shows: fraction digits or significant digits, the two kinds both ICU's <code class="lang-kotlin">NumberFormat</code> and <code class="lang-kotlin">NSNumberFormatter</code> have. Rounding is half-even, both platforms' default, unless <a href="-number-options/rounding-mode.html">NumberOptions.roundingMode</a> says otherwise.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1941467837%2FClasslikes%2F-133379366" anchor-label="RoundingMode" id="-1941467837%2FClasslikes%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-rounding-mode/index.html"><span>Rounding</span><wbr><span><span>Mode</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1941467837%2FClasslikes%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-rounding-mode/index.html">RoundingMode</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-rounding-mode/index.html">RoundingMode</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">How a number is rounded to the digits it shows: the modes both ICU's <code class="lang-kotlin">NumberFormat</code> and <code class="lang-kotlin">NSNumberFormatter</code> have. Examples round to no fraction digits.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="-814311450%2FFunctions%2F2034767696" anchor-label="decimalOf" id="-814311450%2FFunctions%2F2034767696" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="decimal-of.html"><span>decimal</span><wbr><span><span>Of</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-814311450%2FFunctions%2F2034767696"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":forma-core/androidMain" data-filterable-set=":forma-core/androidMain" data-active="" data-toggle=":forma-core/androidMain">android</button><button class="platform-bookmark" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain" data-toggle=":forma-core/commonMain">common</button><button class="platform-bookmark" data-filterable-current=":forma-core/iosMain" data-filterable-set=":forma-core/iosMain" data-toggle=":forma-core/iosMain">ios</button><button class="platform-bookmark" data-filterable-current=":forma-core/jvmMain" data-filterable-set=":forma-core/jvmMain" data-toggle=":forma-core/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-togglable=":forma-core/androidMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, through its shortest decimal form: 0.1 is exactly 0.1. NaN and ±∞ go to the platform: <code class="lang-kotlin">BigDecimal</code> throws <code class="lang-kotlin">NumberFormatException</code>; <code class="lang-kotlin">NSDecimalNumber</code> makes NaN and +∞ NaN, and -∞ 0.</p></div><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, every digit kept.</p></div><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">unscaled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">scale<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">unscaled</a> with its decimal point moved <a href="decimal-of.html">scale</a> digits to the left: <code class="lang-kotlin">decimalOf(123450, 2)</code> is 1234.50. For amounts sent as a whole number of minor units, such as cents. The scale is the sender's: currencies and APIs differ, and it isn't read from the currency. A negative <a href="decimal-of.html">scale</a> moves the point right: <code class="lang-kotlin">decimalOf(5, -3)</code> is 5000.</p></div></div><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, through its shortest decimal form: 0.1 is exactly 0.1. NaN and ±∞ go to the platform: <code class="lang-kotlin">BigDecimal</code> throws <code class="lang-kotlin">NumberFormatException</code>; <code class="lang-kotlin">NSDecimalNumber</code> makes NaN and +∞ NaN, and -∞ 0.</p></div><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, every digit kept.</p></div><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">unscaled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">scale<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">unscaled</a> with its decimal point moved <a href="decimal-of.html">scale</a> digits to the left: <code class="lang-kotlin">decimalOf(123450, 2)</code> is 1234.50. For amounts sent as a whole number of minor units, such as cents. The scale is the sender's: currencies and APIs differ, and it isn't read from the currency. A negative <a href="decimal-of.html">scale</a> moves the point right: <code class="lang-kotlin">decimalOf(5, -3)</code> is 5000.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/iosMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, through its shortest decimal form: 0.1 is exactly 0.1. NaN and ±∞ go to the platform: <code class="lang-kotlin">BigDecimal</code> throws <code class="lang-kotlin">NumberFormatException</code>; <code class="lang-kotlin">NSDecimalNumber</code> makes NaN and +∞ NaN, and -∞ 0.</p></div><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, every digit kept.</p></div><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">unscaled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">scale<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">unscaled</a> with its decimal point moved <a href="decimal-of.html">scale</a> digits to the left: <code class="lang-kotlin">decimalOf(123450, 2)</code> is 1234.50. For amounts sent as a whole number of minor units, such as cents. The scale is the sender's: currencies and APIs differ, and it isn't read from the currency. A negative <a href="decimal-of.html">scale</a> moves the point right: <code class="lang-kotlin">decimalOf(5, -3)</code> is 5000.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/jvmMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, through its shortest decimal form: 0.1 is exactly 0.1. NaN and ±∞ go to the platform: <code class="lang-kotlin">BigDecimal</code> throws <code class="lang-kotlin">NumberFormatException</code>; <code class="lang-kotlin">NSDecimalNumber</code> makes NaN and +∞ NaN, and -∞ 0.</p></div><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">value</a> as a <a href="-decimal/index.html">Decimal</a>, every digit kept.</p></div><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="decimal-of.html"><span class="token function">decimalOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">unscaled<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">scale<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-decimal/index.html">Decimal</a></div><div class="brief "><p class="paragraph"><a href="decimal-of.html">unscaled</a> with its decimal point moved <a href="decimal-of.html">scale</a> digits to the left: <code class="lang-kotlin">decimalOf(123450, 2)</code> is 1234.50. For amounts sent as a whole number of minor units, such as cents. The scale is the sender's: currencies and APIs differ, and it isn't read from the currency. A negative <a href="decimal-of.html">scale</a> moves the point right: <code class="lang-kotlin">decimalOf(5, -3)</code> is 5000.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1832344198%2FFunctions%2F2034767696" anchor-label="defaultLocale" id="-1832344198%2FFunctions%2F2034767696" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain" data-filterable-set=":forma-core/commonMain,:forma-core/androidMain,:forma-core/iosMain,:forma-core/jvmMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="default-locale.html"><span>default</span><wbr><span><span>Locale</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1832344198%2FFunctions%2F2034767696"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted  with-platform-tabs" data-platform-hinted="data-platform-hinted">
+                    <div class="platform-bookmarks-row" data-toggle-list="data-toggle-list"><button class="platform-bookmark" data-filterable-current=":forma-core/androidMain" data-filterable-set=":forma-core/androidMain" data-active="" data-toggle=":forma-core/androidMain">android</button><button class="platform-bookmark" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain" data-toggle=":forma-core/commonMain">common</button><button class="platform-bookmark" data-filterable-current=":forma-core/iosMain" data-filterable-set=":forma-core/iosMain" data-toggle=":forma-core/iosMain">ios</button><button class="platform-bookmark" data-filterable-current=":forma-core/jvmMain" data-filterable-set=":forma-core/jvmMain" data-toggle=":forma-core/jvmMain">jvm</button></div>
+<div class="content sourceset-dependent-content" data-togglable=":forma-core/androidMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="default-locale.html"><span class="token function">defaultLocale</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-locale/index.html">Locale</a></div><div class="brief "><p class="paragraph">The device's locale for formatting, read on each call.</p></div></div><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">expect </span><span class="token keyword">fun </span><a href="default-locale.html"><span class="token function">defaultLocale</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-locale/index.html">Locale</a></div><div class="brief "><p class="paragraph">The device's locale for formatting, read on each call.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/iosMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="default-locale.html"><span class="token function">defaultLocale</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-locale/index.html">Locale</a></div><div class="brief "><p class="paragraph">The device's locale for formatting, read on each call.</p></div></div><div class="content sourceset-dependent-content" data-togglable=":forma-core/jvmMain"><div class="symbol monospace"><span class="token keyword">actual </span><span class="token keyword">fun </span><a href="default-locale.html"><span class="token function">defaultLocale</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-locale/index.html">Locale</a></div><div class="brief "><p class="paragraph">The device's locale for formatting, read on each call.</p></div></div>                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

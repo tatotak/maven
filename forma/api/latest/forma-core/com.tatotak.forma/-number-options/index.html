@@ -1,0 +1,415 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>NumberOptions</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    Forma
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.0.2
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":forma-core/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":forma-core/commonMain" data-filter=":forma-core/commonMain">
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Forma
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="forma-core::com.tatotak.forma/NumberOptions///PointingToDeclaration//-133379366">
+  <div class="breadcrumbs"><a href="../../index.html">forma-core</a><span class="delimiter">/</span><a href="../index.html">com.tatotak.forma</a><span class="delimiter">/</span><span class="current">NumberOptions</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Number</span><wbr><span><span>Options</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">data </span><span class="token keyword">class </span><a href="index.html">NumberOptions</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span class="token keyword">val </span>precision<span class="token operator">: </span><a href="../-precision/index.html">Precision</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>integerDigits<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>roundingMode<span class="token operator">: </span><a href="../-rounding-mode/index.html">RoundingMode</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>grouping<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>roundingIncrement<span class="token operator">: </span><a href="../-decimal/index.html">Decimal</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>multiplier<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>groupingSize<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>secondaryGroupingSize<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>decimalSeparatorAlwaysShown<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>positivePrefix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>positiveSuffix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>negativePrefix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>negativeSuffix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>paddingWidth<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>paddingCharacter<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char/index.html">Char</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>paddingPosition<span class="token operator">: </span><a href="../-padding-position/index.html">PaddingPosition</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>pattern<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter "><span class="token keyword">val </span>symbols<span class="token operator">: </span><a href="../-number-symbols/index.html">NumberSymbols</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div><p class="paragraph">How a number is written, for numbers, money and units: the settings ICU's <code class="lang-kotlin">DecimalFormat</code> and <code class="lang-kotlin">NSNumberFormatter</code> share. A plain value, so one can be kept and reused.</p><p class="paragraph">Every option is <code class="lang-kotlin">null</code> by default, and a <code class="lang-kotlin">null</code> option isn't sent to the platform: the style, currency and locale keep their own. <code class="lang-kotlin">NumberOptions()</code> changes nothing. A value that is set goes to the platform unchanged, <code class="lang-kotlin">true</code> and the platform's own default included.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="tableheader">Constructors</h2>
+        <div class="table"><a data-name="-443767198%2FConstructors%2F-133379366" anchor-label="NumberOptions" id="-443767198%2FConstructors%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-number-options.html"><span>Number</span><wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-443767198%2FConstructors%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">precision<span class="token operator">: </span><a href="../-precision/index.html">Precision</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">integerDigits<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">roundingMode<span class="token operator">: </span><a href="../-rounding-mode/index.html">RoundingMode</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">grouping<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">roundingIncrement<span class="token operator">: </span><a href="../-decimal/index.html">Decimal</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">multiplier<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">groupingSize<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">secondaryGroupingSize<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">decimalSeparatorAlwaysShown<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">positivePrefix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">positiveSuffix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">negativePrefix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">negativeSuffix<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">paddingWidth<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">paddingCharacter<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char/index.html">Char</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">paddingPosition<span class="token operator">: </span><a href="../-padding-position/index.html">PaddingPosition</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">pattern<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span><span class="token operator"> = </span>null<span class="token punctuation">, </span></span><span class="parameter ">symbols<span class="token operator">: </span><a href="../-number-symbols/index.html">NumberSymbols</a><span class="token operator">?</span><span class="token operator"> = </span>null</span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-351107264%2FProperties%2F-133379366" anchor-label="decimalSeparatorAlwaysShown" id="-351107264%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="decimal-separator-always-shown.html"><span>decimal</span><wbr><span>Separator</span><wbr><span>Always</span><wbr><span><span>Shown</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-351107264%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="decimal-separator-always-shown.html">decimalSeparatorAlwaysShown</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><code class="lang-kotlin">true</code> writes the decimal separator even with no fraction digits: "5.". ICU <code class="lang-kotlin">setDecimalSeparatorAlwaysShown</code>, iOS <code class="lang-kotlin">alwaysShowsDecimalSeparator</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="312681193%2FProperties%2F-133379366" anchor-label="grouping" id="312681193%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="grouping.html"><span><span>grouping</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="312681193%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="grouping.html">grouping</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph"><code class="lang-kotlin">false</code> leaves out the grouping separators: "2026". <code class="lang-kotlin">true</code> turns them on, even where the style has none. ICU <code class="lang-kotlin">setGroupingUsed</code>, iOS <code class="lang-kotlin">usesGroupingSeparator</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-348483608%2FProperties%2F-133379366" anchor-label="groupingSize" id="-348483608%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="grouping-size.html"><span>grouping</span><wbr><span><span>Size</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-348483608%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="grouping-size.html">groupingSize</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The digits in the group next to the decimal separator: 4 writes 1234567 as "123,4567"; 0 leaves out grouping. ICU <code class="lang-kotlin">setGroupingSize</code>, iOS <code class="lang-kotlin">groupingSize</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1722735370%2FProperties%2F-133379366" anchor-label="integerDigits" id="1722735370%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="integer-digits.html"><span>integer</span><wbr><span><span>Digits</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1722735370%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="integer-digits.html">integerDigits</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The fewest and most digits before the decimal separator: <code class="lang-kotlin">2..2</code> writes 5 as "05" and cuts 1234 to "34". ICU <code class="lang-kotlin">setMinimumIntegerDigits</code>/<code class="lang-kotlin">setMaximumIntegerDigits</code>, iOS <code class="lang-kotlin">minimumIntegerDigits</code>/<code class="lang-kotlin">maximumIntegerDigits</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1650688981%2FProperties%2F-133379366" anchor-label="multiplier" id="-1650688981%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="multiplier.html"><span><span>multiplier</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1650688981%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="multiplier.html">multiplier</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Multiplies the number before it's written. It replaces percent's own 100: 1000 writes 1234.5 as "1,234,500" in percent style, with no extra 100. ICU <code class="lang-kotlin">setMultiplier</code>, iOS <code class="lang-kotlin">multiplier</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="676342277%2FProperties%2F-133379366" anchor-label="negativePrefix" id="676342277%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="negative-prefix.html"><span>negative</span><wbr><span><span>Prefix</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="676342277%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="negative-prefix.html">negativePrefix</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Replaces what comes before a negative number, the minus sign included: with "(" and <a href="negative-suffix.html">negativeSuffix</a> ")", -1234.5 is "(1,234.5)". ICU <code class="lang-kotlin">setNegativePrefix</code>, iOS <code class="lang-kotlin">negativePrefix</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1839175130%2FProperties%2F-133379366" anchor-label="negativeSuffix" id="-1839175130%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="negative-suffix.html"><span>negative</span><wbr><span><span>Suffix</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1839175130%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="negative-suffix.html">negativeSuffix</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Replaces what comes after a negative number. ICU <code class="lang-kotlin">setNegativeSuffix</code>, iOS <code class="lang-kotlin">negativeSuffix</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1137225612%2FProperties%2F-133379366" anchor-label="paddingCharacter" id="-1137225612%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="padding-character.html"><span>padding</span><wbr><span><span>Character</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1137225612%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="padding-character.html">paddingCharacter</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-char/index.html">Char</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">What pads, a space by default. ICU <code class="lang-kotlin">setPadCharacter</code>, which takes one UTF-16 unit; iOS <code class="lang-kotlin">paddingCharacter</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-956904716%2FProperties%2F-133379366" anchor-label="paddingPosition" id="-956904716%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="padding-position.html"><span>padding</span><wbr><span><span>Position</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-956904716%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="padding-position.html">paddingPosition</a><span class="token operator">: </span><a href="../-padding-position/index.html">PaddingPosition</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Where the padding goes. ICU <code class="lang-kotlin">setPadPosition</code>, iOS <code class="lang-kotlin">paddingPosition</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1965885321%2FProperties%2F-133379366" anchor-label="paddingWidth" id="-1965885321%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="padding-width.html"><span>padding</span><wbr><span><span>Width</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1965885321%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="padding-width.html">paddingWidth</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Pads the text to this many characters: 12 with "*" writes 1234.5 as "*****1,234.5". ICU <code class="lang-kotlin">setFormatWidth</code>, iOS <code class="lang-kotlin">formatWidth</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="453329278%2FProperties%2F-133379366" anchor-label="pattern" id="453329278%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="pattern.html"><span><span>pattern</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="453329278%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="pattern.html">pattern</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The number's layout, the same in every locale: <code class="lang-kotlin">"#,##0.00"</code> writes 1234.5 as "1,234.50" in <code class="lang-kotlin">en-US</code> and "1.234,50" in <code class="lang-kotlin">de-DE</code>, its <code class="lang-kotlin">,</code> and <code class="lang-kotlin">.</code> standing for the locale's separators. A <code class="lang-kotlin">;</code> adds a negative layout: <code class="lang-kotlin">"#,##0.00;(#,##0.00)"</code> writes -1234.5 as "(1,234.50)". It replaces the style's layout, its currency or percent sign included unless it holds "¤" or "%": money with <code class="lang-kotlin">"#,##0.00"</code> is "1,234.50", and percent with <code class="lang-kotlin">"0.0"</code> writes 0.256 as "0.3", without its 100. The other options, set after it, override it. ICU <code class="lang-kotlin">applyPattern</code>, iOS <code class="lang-kotlin">positiveFormat</code>, which reads the <code class="lang-kotlin">;</code> part too.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="358867905%2FProperties%2F-133379366" anchor-label="positivePrefix" id="358867905%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="positive-prefix.html"><span>positive</span><wbr><span><span>Prefix</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="358867905%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="positive-prefix.html">positivePrefix</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Replaces what comes before a positive number, the currency sign included: "+" writes 1234.5 euros in <code class="lang-kotlin">en-US</code> as "+1,234.50", with no "€". ICU <code class="lang-kotlin">setPositivePrefix</code>, iOS <code class="lang-kotlin">positivePrefix</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2138317794%2FProperties%2F-133379366" anchor-label="positiveSuffix" id="2138317794%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="positive-suffix.html"><span>positive</span><wbr><span><span>Suffix</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2138317794%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="positive-suffix.html">positiveSuffix</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Replaces what comes after a positive number, a trailing currency or percent sign included. ICU <code class="lang-kotlin">setPositiveSuffix</code>, iOS <code class="lang-kotlin">positiveSuffix</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1600868336%2FProperties%2F-133379366" anchor-label="precision" id="-1600868336%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="precision.html"><span><span>precision</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1600868336%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="precision.html">precision</a><span class="token operator">: </span><a href="../-precision/index.html">Precision</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The fraction or significant digits. Money keeps the currency's own when <code class="lang-kotlin">null</code>: "¥1,234", "$1,234.50".</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1215243251%2FProperties%2F-133379366" anchor-label="roundingIncrement" id="1215243251%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="rounding-increment.html"><span>rounding</span><wbr><span><span>Increment</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1215243251%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="rounding-increment.html">roundingIncrement</a><span class="token operator">: </span><a href="../-decimal/index.html">Decimal</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Rounds to a multiple of it: 0.05 writes 1.23 as "1.25", 5 writes 1233 as "1,235". ICU <code class="lang-kotlin">setRoundingIncrement</code>, iOS <code class="lang-kotlin">roundingIncrement</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-35934315%2FProperties%2F-133379366" anchor-label="roundingMode" id="-35934315%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="rounding-mode.html"><span>rounding</span><wbr><span><span>Mode</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-35934315%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="rounding-mode.html">roundingMode</a><span class="token operator">: </span><a href="../-rounding-mode/index.html">RoundingMode</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">How the number is rounded to the digits shown. Both platforms' default is <a href="../-rounding-mode/-h-a-l-f_-e-v-e-n/index.html">RoundingMode.HALF_EVEN</a>. ICU <code class="lang-kotlin">setRoundingMode</code>, iOS <code class="lang-kotlin">roundingMode</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1248561430%2FProperties%2F-133379366" anchor-label="secondaryGroupingSize" id="1248561430%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="secondary-grouping-size.html"><span>secondary</span><wbr><span>Grouping</span><wbr><span><span>Size</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1248561430%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="secondary-grouping-size.html">secondaryGroupingSize</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The digits in each group after the first: 2 with the usual 3 writes 12345678 as "1,23,45,678". ICU <code class="lang-kotlin">setSecondaryGroupingSize</code>, iOS <code class="lang-kotlin">secondaryGroupingSize</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-694908525%2FProperties%2F-133379366" anchor-label="symbols" id="-694908525%2FProperties%2F-133379366" data-filterable-set=":forma-core/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":forma-core/commonMain" data-filterable-set=":forma-core/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="symbols.html"><span><span>symbols</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-694908525%2FProperties%2F-133379366"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":forma-core/commonMain"><div class="symbol monospace"><span class="token keyword">val </span><a href="symbols.html">symbols</a><span class="token operator">: </span><a href="../-number-symbols/index.html">NumberSymbols</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The separators and signs, each replacing the locale's own: see <a href="../-number-symbols/index.html">NumberSymbols</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

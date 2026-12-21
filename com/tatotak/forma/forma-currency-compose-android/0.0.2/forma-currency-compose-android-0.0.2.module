@@ -1,0 +1,154 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-currency-compose/0.0.2/forma-currency-compose-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-currency-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-currency",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency-compose.aar",
+          "url": "forma-currency-compose-android-0.0.2.aar",
+          "size": 1961,
+          "sha512": "a365ba146ec818cdab743fcf52a80db8f49ae145dbc339d6f1e7fc2e254fc04d14bc27a5f0acca20a761bc4cebb6c044321753ceae6d8db1bad828bb8e9f7ebf",
+          "sha256": "a37a94961ed3389b279b14bd2bcbc15eb0d5d0e5749580f1b0740f50016af5e4",
+          "sha1": "ad19e3930770e38f71364a7c369a1ebd0c482b92",
+          "md5": "d9b2c4e71c926b3a81c9a34b7b61abd5"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-currency",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core-compose",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-currency-compose.aar",
+          "url": "forma-currency-compose-android-0.0.2.aar",
+          "size": 1961,
+          "sha512": "a365ba146ec818cdab743fcf52a80db8f49ae145dbc339d6f1e7fc2e254fc04d14bc27a5f0acca20a761bc4cebb6c044321753ceae6d8db1bad828bb8e9f7ebf",
+          "sha256": "a37a94961ed3389b279b14bd2bcbc15eb0d5d0e5749580f1b0740f50016af5e4",
+          "sha1": "ad19e3930770e38f71364a7c369a1ebd0c482b92",
+          "md5": "d9b2c4e71c926b3a81c9a34b7b61abd5"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-currency-compose-android-sources.jar",
+          "url": "forma-currency-compose-android-0.0.2-sources.jar",
+          "size": 1634,
+          "sha512": "15cae4b87371b8a2bd508b92d49648a77cf9ad28f49cecbd5407d0344c3e06af99f65509fdcd7417810e45075b3ba51c08b2d9fa932d4da7bed2add0091af31e",
+          "sha256": "ed8f0dda221abf7f259f67fe4331553d9d8e22378289f02f64daed698af3ba88",
+          "sha1": "884d48a6ed3f4e5ab9bfac60062c966891061fc0",
+          "md5": "fb12237b92d3e9321f30a6c231d00b87"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../forma-core-compose/0.0.2/forma-core-compose-0.0.2.module",
+    "group": "com.tatotak.forma",
+    "module": "forma-core-compose",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-core-compose.aar",
+          "url": "forma-core-compose-android-0.0.2.aar",
+          "size": 2558,
+          "sha512": "c7e6acbc00ea633948d9ae06ed461e79f288909866046c60b0a3c522258c4efdc4b13abac822e65271f437b8323436fd1ea695141c38db6f12dfd28e9e73c4b7",
+          "sha256": "3f209a6b91680de97ff19ce9697575ebf98b619db41267aa629ef47ab40806aa",
+          "sha1": "7f737c7dda932604780af6153b5fe1db08ba953f",
+          "md5": "2f30ece45a19d76122bbbdac6a0eb194"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.forma",
+          "module": "forma-core",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.12.2"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forma-core-compose.aar",
+          "url": "forma-core-compose-android-0.0.2.aar",
+          "size": 2558,
+          "sha512": "c7e6acbc00ea633948d9ae06ed461e79f288909866046c60b0a3c522258c4efdc4b13abac822e65271f437b8323436fd1ea695141c38db6f12dfd28e9e73c4b7",
+          "sha256": "3f209a6b91680de97ff19ce9697575ebf98b619db41267aa629ef47ab40806aa",
+          "sha1": "7f737c7dda932604780af6153b5fe1db08ba953f",
+          "md5": "2f30ece45a19d76122bbbdac6a0eb194"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "forma-core-compose-android-sources.jar",
+          "url": "forma-core-compose-android-0.0.2-sources.jar",
+          "size": 2400,
+          "sha512": "7df5d4c8bb58ab6dc0c4c86b3d3234f0baab1ce42e3b07cc547bf3e18df12e8b6db2a85daa359ee43bba01690a31d865c439833a696405501b85734c2e0794ab",
+          "sha256": "6a4502a4541018c88fd9a8cba3a6f9df40a31e8761424e0a0f5d5b5b6a83f943",
+          "sha1": "d389d3439691049eb3728f67a0c594405eae2734",
+          "md5": "f2a2d3f0cb72823397908c56ad24b521"
+        }
+      ]
+    }
+  ]
+}
