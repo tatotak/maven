@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../loop-compose/0.0.18/loop-compose-0.0.18.module",
+    "group": "com.tatotak.loop",
+    "module": "loop-compose",
+    "version": "0.0.18",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.18"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-compose-jvm.jar",
+          "url": "loop-compose-jvm-0.0.18.jar",
+          "size": 29123,
+          "sha512": "1d88d8b07406121830d667c82040fdd0095b6ffde2ec93fb8db467535c2dcfc1c02c61c23a99c308f361f5ac42e65751bc153a1f3c8cf6e1d9b110df51ddad5c",
+          "sha256": "eac211b6a5b107e3cf10498f996d70721a6f1263ec2012ae0051d1e93beff5d6",
+          "sha1": "981652ca3d9b4ae35400e4964256c104d41e86dd",
+          "md5": "d9ee0befbc63c3b87b7a5811ef035cdd"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.loop",
+          "module": "loop-core",
+          "version": {
+            "requires": "0.0.18"
+          }
+        },
+        {
+          "group": "org.jetbrains.androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "loop-compose-jvm.jar",
+          "url": "loop-compose-jvm-0.0.18.jar",
+          "size": 29123,
+          "sha512": "1d88d8b07406121830d667c82040fdd0095b6ffde2ec93fb8db467535c2dcfc1c02c61c23a99c308f361f5ac42e65751bc153a1f3c8cf6e1d9b110df51ddad5c",
+          "sha256": "eac211b6a5b107e3cf10498f996d70721a6f1263ec2012ae0051d1e93beff5d6",
+          "sha1": "981652ca3d9b4ae35400e4964256c104d41e86dd",
+          "md5": "d9ee0befbc63c3b87b7a5811ef035cdd"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "loop-compose-jvm-sources.jar",
+          "url": "loop-compose-jvm-0.0.18-sources.jar",
+          "size": 2678,
+          "sha512": "65deabc21b93fec30ea22b76e9172056c949d445234084c7c3c5e9970556cfc15801387d9fa4b044663b3f159b50360bab615c78abe3bc7b6906679cd1d31498",
+          "sha256": "3a24428c13024ae4bb58598ddd2e7881b0eccca3d4f2d1cb0e0cac32ac641657",
+          "sha1": "6e97c00c77807dc2d99b85b2b47addb25ddc0424",
+          "md5": "fc64df791386a03e44437424fc7a6f5e"
+        }
+      ]
+    }
+  ]
+}
