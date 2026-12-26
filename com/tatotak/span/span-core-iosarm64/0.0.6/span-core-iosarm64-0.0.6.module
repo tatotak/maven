@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../span-core/0.0.6/span-core-0.0.6.module",
+    "group": "com.tatotak.span",
+    "module": "span-core",
+    "version": "0.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-text",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-core-iosArm64Main.klib",
+          "url": "span-core-iosarm64-0.0.6.klib",
+          "size": 9040,
+          "sha512": "aef3fd58d413b3659cfbfacb822d9060b3a968729450fd0bed799558a71dd5bf51397d3fcb7b31c473194abcfca2437ced851e0baf91bb60ccd3d9aa465970fb",
+          "sha256": "3643a23aff77d8cac55de2326b3fd0f4ffc04327af1babfea037d480fb54779b",
+          "sha1": "57dc574eff52a384f2a55aa59097556239188343",
+          "md5": "7023dd70371b5bc00ab8f38c04fa8b7b"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "span-core-iosarm64-sources.jar",
+          "url": "span-core-iosarm64-0.0.6-sources.jar",
+          "size": 1218,
+          "sha512": "4124b889411f017cad514ccb8887c9ffd6fe0d1fedab83ec913a638e73e1b48b23481f6bc03e5dd96e246a6cb524555314a62bcdacd2dfd9a70d6085f84f620b",
+          "sha256": "5b42e0782e610c4e1f486014e299c3ef37076709c3da3c530d14070e56a462c7",
+          "sha1": "78b4db94d1301a298d7b47116dc2112b75f4392e",
+          "md5": "32c3ed40790b7cc1b9a27fd8ce0219d5"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui-text",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-core-iosarm64-metadata.jar",
+          "url": "span-core-iosarm64-0.0.6-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

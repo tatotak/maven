@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../span-compose/0.0.6/span-compose-0.0.6.module",
+    "group": "com.tatotak.span",
+    "module": "span-compose",
+    "version": "0.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.span",
+          "module": "span-core",
+          "version": {
+            "requires": "0.0.6"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-compose.aar",
+          "url": "span-compose-android-0.0.6.aar",
+          "size": 6724,
+          "sha512": "33e0626ceb065fff1109b714c9344e31043cb943988a63c382c2b1f2b1200cd295ae8ae04de432fd5509629d96eac46e73c7ac6649498c9a8fd2f7d03a4ada66",
+          "sha256": "ccf8893ea7c40a3da41da370caee2e9dc9a87247c637a531e5f0153742f30449",
+          "sha1": "ec379ca39ef2b0292ccd016564d9311d30033e9f",
+          "md5": "8b1ee8b40b87ea4eeaaa2452a163309f"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.tatotak.span",
+          "module": "span-core",
+          "version": {
+            "requires": "0.0.6"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.components",
+          "module": "components-resources",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "span-compose.aar",
+          "url": "span-compose-android-0.0.6.aar",
+          "size": 6724,
+          "sha512": "33e0626ceb065fff1109b714c9344e31043cb943988a63c382c2b1f2b1200cd295ae8ae04de432fd5509629d96eac46e73c7ac6649498c9a8fd2f7d03a4ada66",
+          "sha256": "ccf8893ea7c40a3da41da370caee2e9dc9a87247c637a531e5f0153742f30449",
+          "sha1": "ec379ca39ef2b0292ccd016564d9311d30033e9f",
+          "md5": "8b1ee8b40b87ea4eeaaa2452a163309f"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "span-compose-android-sources.jar",
+          "url": "span-compose-android-0.0.6-sources.jar",
+          "size": 2108,
+          "sha512": "2fbe0255be434331a09bc425807ec5da2e7ab4e935b79f762df852639914105d8c8fa5d2b110b54af3916370432fe52ba46c02e86c4bffc0fc6c8673004976f9",
+          "sha256": "7f06c526a7df55c678169095c2c91ee1e6779eec91b0fcae3faedd9f7d044eb1",
+          "sha1": "f04294d01957b979707fcd1813a06eb7a34aa40d",
+          "md5": "83b13d8b018e2b62652d760294f4e530"
+        }
+      ]
+    }
+  ]
+}
